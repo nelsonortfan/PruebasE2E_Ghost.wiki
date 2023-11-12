@@ -4,7 +4,10 @@
 | Funcionalidad   | Escenario de prueba | Pruebas Cypress | Pruebas Kraken | Responsable |
 | ----------- | ----------- | ----------- |----------- | ----------- |
 | [F1: Members](members)|||| Juan Ardila |
-| [F2: Pages](pages)|||| Nelson Farfan|
+| [F2: Pages](pages)|[F2.1: Crear page]()||| Nelson Ortiz|
+| [F2: Pages](pages)|||| Nelson Ortiz|
+| [F2: Pages](pages)|||| Nelson Ortiz|
+| [F2: Pages](pages)|||| Nelson Ortiz|
 | [F3: Posts](posts)|[F3.1: Crear post](https://github.com/nelsonortfan/PruebasE2E_Ghost/wiki/posts#caso-f31-crear-post) |Si|| Jairo Bernal |
 | [F3: Posts](posts)|F3.2: Modificar un post|Si|| Jairo Bernal |
 | [F3: Posts](posts)|F3.3: Eliminar un post|Si|| Jairo Bernal |
