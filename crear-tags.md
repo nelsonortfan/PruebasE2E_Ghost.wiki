@@ -1,7 +1,7 @@
 # Funcionalidad F4: Tags
 
 
-## Caso F3.1: Crear post:
+## Caso F4.1: Crear tag:
 
 <table>
   <tr>
@@ -10,7 +10,7 @@
   </tr>
   <tr>
     <th>Hecho por:</th>
-    <td>Angel Ras</td>
+    <td>Angel Racini</td>
   </tr>
   <tr>
     <th>Objetivo:</th>
