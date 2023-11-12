@@ -3,10 +3,10 @@
 
 | Funcionalidad   | Escenario de prueba | Pruebas Cypress | Pruebas Kraken | Responsable |
 | ----------- | ----------- | ----------- |----------- | ----------- |
-| [F1: Members](members)| [F1.1: Agregar un miembro](members#caso-f11-crear-miembro)|Sí|Sí| Juan Ardila |
-| [F1: Members](members)|[F1.2: Importar miembros](members#caso-f12-importar-miembros)|Si|No| Juan Ardila |
-| [F1: Members](members)|[F1.3: Buscar miembros](members#caso-f13-buscar-nombre-de-miembro-por-buscador)|Si|Si| Juan Ardila |
-| [F1: Members](members)|[F1.4: Filtrar miembros](members#caso-f14-buscar-miembro-por-filtro-usando-email)|Si|Si| Juan Ardila |
+| [F1: Members](members)| [F1.1: Agregar un miembro](members#caso-f11-crear-miembro)|Sí|Sí| Juan Andrés Ardila |
+| [F1: Members](members)|[F1.2: Importar miembros](members#caso-f12-importar-miembros)|Si|No| Juan Andrés Ardila |
+| [F1: Members](members)|[F1.3: Buscar miembros](members#caso-f13-buscar-nombre-de-miembro-por-buscador)|Si|Si| Juan Andrés Ardila |
+| [F1: Members](members)|[F1.4: Filtrar miembros](members#caso-f14-buscar-miembro-por-filtro-usando-email)|Si|Si| Juan Andrés Ardila |
 | F2: Pages|[F2.1: Crear page](https://github.com/nelsonortfan/PruebasE2E_Ghost/wiki/crear-page) Crear una nueva Page con titulo y descripción por parte del usuario|Si|Si| Nelson Ortiz|
 | F2: Pages|[F2.2: Actualizar page](https://github.com/nelsonortfan/PruebasE2E_Ghost/wiki/Actualizar-Page) Actualizar una page creada por el usuario cambiando el titulo que coloco inicialmente|Si|Si| Nelson Ortiz|
 | F2: Pages|[F2.3: Eliminar page](https://github.com/nelsonortfan/PruebasE2E_Ghost/wiki/Eliminar-Page) Eliminar una page del usuario creada con anterioridad|Si|Si| Nelson Ortiz|
@@ -23,7 +23,7 @@
 | F5: Settings|[F5.1](F5.1-Actualizar-configracion-mailgun): En configuración(Email newsletter) llenar el formulario de mailgun, verificar que se guarda|Si | Si|  Jairo Bernal |
 | F5: Settings|[F5.2](delete-all-content): Crear un tag y luego eliminar todo el contenido de la DB desde settings - labs - delete all content y finalmente verificar que no hayan tags listados| Si| Si |  Angel Racini |
 | F5: Settings|[F5.3](https://github.com/nelsonortfan/PruebasE2E_Ghost/wiki/Actualizar-Datos-de-Staff) Actualizar la información de las redes sociales y ubicación del Owner en la opción Staff|Si |Si |Nelson Ortiz  |
-| [F5: Settings](settings)|| | |  |
+| [F5: Settings](settings)|[F5.4](change-title) Cambiar el título del site de Ghost|Sí|Sí| Juan Andrés Ardila |
 
 
 # Ventajas y desventajas
