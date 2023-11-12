@@ -19,8 +19,8 @@
 | F4: Tags|[F4.5](create-invalid-tag): Crear un tag con elementos inválidos y verificar errores, finalmente verificar que no se encuentre listado|Si|Si|Angel Racini |
 | F5: Settings|[F5.1](F5.1-Actualizar-configracion-mailgun): En configuración(Email newsletter) llenar el formulario de mailgun, verificar que se guarda|Si | Si|  Jairo Bernal |
 | F5: Settings|[F5.2](delete-all-content): Crear un tag y luego eliminar todo el contenido de la DB desde settings - labs - delete all content y finalmente verificar que no hayan tags listados| Si| Si |  Angel Racini |
+| [F5: Settings](settings)|[F5.3] Actualizar la información de las redes sociales y ubicación del Owner en la opción Staff|Si |Si |Nelson Ortiz  |
 | [F5: Settings](settings)|| | |  |
-| [F5: Settings](settings)|[F5.4] Actualizar la información de las redes sociales y ubicación del Owner en la opción Staff| |Si |Nelson Ortiz  |
 
 
 # Ventajas y desventajas
