@@ -27,3 +27,5 @@
 
 
 ### Resultados ghosts
+![image](https://github.com/nelsonortfan/PruebasE2E_Ghost/assets/142318127/294cd287-42a3-4813-9463-ce7dc17d97f9)
+
