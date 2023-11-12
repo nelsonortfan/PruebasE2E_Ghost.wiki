@@ -27,4 +27,9 @@
 ![imagen](https://github.com/nelsonortfan/PruebasE2E_Ghost/assets/98657762/d102111a-474c-4da0-90ca-5ec7b8ac523b)
 
 
-### Resultados ghosts
+### Resultados Kraken
+
+![imagen](https://github.com/nelsonortfan/PruebasE2E_Ghost/assets/98657762/0f898629-1cdf-4365-8289-5dc948520568)
+
+![imagen](https://github.com/nelsonortfan/PruebasE2E_Ghost/assets/98657762/966cd277-5105-440b-8358-9f37a9ea4b9d)
+
