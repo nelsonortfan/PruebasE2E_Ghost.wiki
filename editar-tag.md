@@ -1,7 +1,7 @@
 # Funcionalidad F4: Tags
 
 
-## Caso F4.1: Crear tag:
+## Caso F4.2: Editar tag:
 
 <table>
   <tr>
@@ -18,7 +18,7 @@
   </tr>
   <tr>
     <th>Descripción:</th>
-    <td>Crear un tag nuevo y guardarlo exitosamente, finalmente verificar que se encuentre listado</td>
+    <td>Editar un tag ya existente, cambiar el nombre y verificar que se encuentre listado con el nuevo nombre</td>
   </tr>
 </table>
 
