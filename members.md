@@ -108,5 +108,8 @@ Exitoso
 
 ### Resultados kraken
 Exitoso
-[Report F1.4 Kraken.pdf](https://github.com/nelsonortfan/PruebasE2E_Ghost/files/13329449/Report.F1.4.Kraken.pdf)
+
+![Report F1 4 Kraken_page-0001](https://github.com/nelsonortfan/PruebasE2E_Ghost/assets/142345624/15e51ad7-f713-4ad7-a88f-f75710cd2db2)
+![Report F1 4 Kraken_page-0002](https://github.com/nelsonortfan/PruebasE2E_Ghost/assets/142345624/1ee0a4c4-25c1-49c7-82f4-358db7b66fc7)
+![Report F1 4 Kraken_page-0003](https://github.com/nelsonortfan/PruebasE2E_Ghost/assets/142345624/3a6cbe9a-a854-4fce-8e27-68e29b48f06c)
 
