@@ -28,6 +28,7 @@ Exitoso
 
 ### Resultados Kraken
 Exitoso
+
 ![Report F5 4 Kraken](https://github.com/nelsonortfan/PruebasE2E_Ghost/assets/142345624/c4b58e48-bfbc-4851-8fb1-7c902144579b)
 
 ![Report F5 4-2 Kraken](https://github.com/nelsonortfan/PruebasE2E_Ghost/assets/142345624/cfc61a8d-bdbf-4cbe-a321-7431511b9035)
