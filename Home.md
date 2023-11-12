@@ -4,10 +4,10 @@
 | Funcionalidad   | Escenario de prueba | Pruebas Cypress | Pruebas Kraken | Responsable |
 | ----------- | ----------- | ----------- |----------- | ----------- |
 | [F1: Members](members)|||| Juan Ardila |
-| [F2: Pages](pages)|[F2.1: Crear page](https://github.com/nelsonortfan/PruebasE2E_Ghost/wiki/crear-page) Crear una nueva Page con titulo y descripción por parte del usuario|Si|Si| Nelson Ortiz|
-| [F2: Pages](pages)|[F2.2: Actualizar page](https://github.com/nelsonortfan/PruebasE2E_Ghost/wiki/Actualizar-Page) Actualizar una page creada por el usuario cambiando el titulo que coloco inicialmente|Si|Si| Nelson Ortiz|
-| [F2: Pages](pages)|[F2.3: Eliminar page](https://github.com/nelsonortfan/PruebasE2E_Ghost/wiki/Eliminar-Page) Eliminar una page del usuario creada con anterioridad|Si|Si| Nelson Ortiz|
-| [F2: Pages](pages)|[F2.4: Crear page con titulo repetido](https://github.com/nelsonortfan/PruebasE2E_Ghost/wiki/Crear-2-pages-con-titulos-repetidos) Crear 2 paginas seguidas con el mismo titulo para validar que este campo no es un único|Si|Si| Nelson Ortiz|
+| F2: Pages|[F2.1: Crear page](https://github.com/nelsonortfan/PruebasE2E_Ghost/wiki/crear-page) Crear una nueva Page con titulo y descripción por parte del usuario|Si|Si| Nelson Ortiz|
+| F2: Pages|[F2.2: Actualizar page](https://github.com/nelsonortfan/PruebasE2E_Ghost/wiki/Actualizar-Page) Actualizar una page creada por el usuario cambiando el titulo que coloco inicialmente|Si|Si| Nelson Ortiz|
+| F2: Pages|[F2.3: Eliminar page](https://github.com/nelsonortfan/PruebasE2E_Ghost/wiki/Eliminar-Page) Eliminar una page del usuario creada con anterioridad|Si|Si| Nelson Ortiz|
+| F2: Pages|[F2.4: Crear page con titulo repetido](https://github.com/nelsonortfan/PruebasE2E_Ghost/wiki/Crear-2-pages-con-titulos-repetidos) Crear 2 paginas seguidas con el mismo titulo para validar que este campo no es un único|Si|Si| Nelson Ortiz|
 | [F3: Posts](posts)|[F3.1: Crear post](posts#caso-f31-crear-post) |Si|Si| Jairo Bernal |
 | [F3: Posts](posts)|[F3.2: Modificar un post](posts#caso-f32-modificar-post)|Si|Si| Jairo Bernal |
 | [F3: Posts](posts)|[F3.3: Eliminar un post](posts#caso-f33-eliminar-post)|Si|Si| Jairo Bernal |
@@ -19,7 +19,7 @@
 | F4: Tags|[F4.5](create-invalid-tag): Crear un tag con elementos inválidos y verificar errores, finalmente verificar que no se encuentre listado|Si|Si|Angel Racini |
 | F5: Settings|[F5.1](F5.1-Actualizar-configracion-mailgun): En configuración(Email newsletter) llenar el formulario de mailgun, verificar que se guarda|Si | Si|  Jairo Bernal |
 | F5: Settings|[F5.2](delete-all-content): Crear un tag y luego eliminar todo el contenido de la DB desde settings - labs - delete all content y finalmente verificar que no hayan tags listados| Si| Si |  Angel Racini |
-| [F5: Settings](settings)|[F5.3](https://github.com/nelsonortfan/PruebasE2E_Ghost/wiki/Actualizar-Datos-de-Staff) Actualizar la información de las redes sociales y ubicación del Owner en la opción Staff|Si |Si |Nelson Ortiz  |
+| F5: Settings|[F5.3](https://github.com/nelsonortfan/PruebasE2E_Ghost/wiki/Actualizar-Datos-de-Staff) Actualizar la información de las redes sociales y ubicación del Owner en la opción Staff|Si |Si |Nelson Ortiz  |
 | [F5: Settings](settings)|| | |  |
 
 
