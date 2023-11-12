@@ -23,7 +23,7 @@
 | F5: Settings|[F5.1](F5.1-Actualizar-configracion-mailgun): En configuración(Email newsletter) llenar el formulario de mailgun, verificar que se guarda|Si | Si|  Jairo Bernal |
 | F5: Settings|[F5.2](delete-all-content): Crear un tag y luego eliminar todo el contenido de la DB desde settings - labs - delete all content y finalmente verificar que no hayan tags listados| Si| Si |  Angel Racini |
 | F5: Settings|[F5.3](https://github.com/nelsonortfan/PruebasE2E_Ghost/wiki/Actualizar-Datos-de-Staff) Actualizar la información de las redes sociales y ubicación del Owner en la opción Staff|Si |Si |Nelson Ortiz  |
-| [F5: Settings](settings)|[F5.4](change-title) Cambiar el título del site de Ghost|Sí|Sí| Juan Andrés Ardila |
+| F5: Settings|[F5.4](change-title) Cambiar el título del site de Ghost|Sí|Sí| Juan Andrés Ardila |
 
 
 # Ventajas y desventajas
