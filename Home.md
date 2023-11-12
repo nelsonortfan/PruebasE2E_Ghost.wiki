@@ -18,3 +18,10 @@
 | F5: Settings|[F5.2](delete-all-content): Crear un tag y luego eliminar todo el contenido de la DB desde settings - labs - delete all content y finalmente verificar que no hayan tags listados| Si| Si |  Angel Racini |
 | [F5: Settings](settings)|| | |  |
 
+# Ventajas y desventajas
+
+| Herramienta      | Ventajas | Desventajas |
+| ----------- | ----------- | ----------- |
+| Cypress      | <ul> <li>Documentación extensiva</li><li>Ecosistema desarrollado</li><li>Uso de chai y jquery</li><li> Encapsulación de funcionalidades</li><li>Las pruebas se ejecutan más rápido ya que no hay que esperar entre acciones.</li><li>Permite seleccionar elementos de forma genérica </li></ul>|<ul><li>Solo personas que conozcan el código pueden interpretar que se está haciendo </li><li>Solo pruebas web</li></ul>|
+| Kraken   | <ul><li>Tests descriptivos y documentados ya que se expresan en lenguaje natural </li><li>Es más flexible en cuanto al uso de librerías adicionales para el desarrollo de los test.</li><li>Permite prueba de aplicaciones móviles</li><li>Permite pruebas que requieren la comunicación de dos instancias o usuarios.</li></ul>       |<ul><li>Documentación pobre<li>La configuración inicial requerida para ejecutarse es algo compleja y puede variar entre SO</li><li>Debe hacer acciones a elementos específicos haciendo que si la página no se ve igual estos fallen.  </li><li>Para trabajar con Aserciones se debe instalar adicionalmente la librería de Chai</li><li>Múltiples escenarios en un solo archivo abre ventanas múltiples del navegador, lo cual consume recursos adicionales de la máquina.</li></ul>|
+
