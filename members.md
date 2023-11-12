@@ -28,6 +28,10 @@ Exitosos
 
 ### Resultados Kraken
 Exitosos
+![Report F1 4 Kraken_page-0001](https://github.com/nelsonortfan/PruebasE2E_Ghost/assets/142345624/8959783c-1bed-46a1-ac4e-499a66e87fe2)
+![Report F1 4 Kraken_page-0002](https://github.com/nelsonortfan/PruebasE2E_Ghost/assets/142345624/03ac0140-5977-481f-9602-1ec9a34b894c)
+![Report F1 4 Kraken_page-0003](https://github.com/nelsonortfan/PruebasE2E_Ghost/assets/142345624/656ec129-0acf-4a4c-8444-066d2a8e0092)
+
 
 ## Caso F1.2: Importar miembros:
 <table>
@@ -80,6 +84,10 @@ Exitoso
 
 ### Resultados Kraken
 Exitoso
+![Report F1 3 Kraken_page-0001](https://github.com/nelsonortfan/PruebasE2E_Ghost/assets/142345624/ba50e5b9-ccc1-4e59-9160-51bfea3a701d)
+![Report F1 3 Kraken_page-0002](https://github.com/nelsonortfan/PruebasE2E_Ghost/assets/142345624/b8409927-efd4-4bd7-bb92-f41d1ff0ec76)
+![Report F1 3 Kraken_page-0003](https://github.com/nelsonortfan/PruebasE2E_Ghost/assets/142345624/02970cb4-9bd2-4095-b8d5-226d39a2bf00)
+
 
 ## Caso F1.4: Buscar miembro por filtro usando email:
 
