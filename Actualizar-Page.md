@@ -14,7 +14,7 @@
   </tr>
   <tr>
     <th>Objetivo:</th>
-    <td>Observar que una pagina creada es actualizad de manera automática con una herramienta de pruebas E2E</td>
+    <td>Observar que una pagina creada es actualizada de manera automática con una herramienta de pruebas E2E</td>
   </tr>
   <tr>
     <th>Descripción:</th>
