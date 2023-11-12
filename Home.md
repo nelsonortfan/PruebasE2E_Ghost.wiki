@@ -10,5 +10,6 @@
 | [Posts](posts)|Eliminar un post|Si|| Jairo Bernal |
 | [Posts](posts)|Listar post|Si|| Jairo Bernal |
 | [Tags](tags)||||Angel Racini |
-| [Settings](settings)|| | |  Todos |
+| [Settings](settings)| En configuración(Email newsletter) llenar el formulario de mailgun, verificar que se guarda| | |  Jairo Bernal |
+| [Settings](settings)|| | |  |
 
