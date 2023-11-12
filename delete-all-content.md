@@ -1,0 +1,26 @@
+# Funcionalidad F5: Settings
+
+
+## Caso F4.4: Delete all content:
+
+<table>
+  <tr>
+    <th>Escenario de prueba:</th>
+    <td>Eliminar todo el contenido de la pagina</td>
+  </tr>
+  <tr>
+    <th>Hecho por:</th>
+    <td>Angel Racini</td>
+  </tr>
+  <tr>
+    <th>Objetivo:</th>
+    <td>Verificar que al editar un tag creado, este se muestre en la lista con los nuevos nuevos valores</td>
+  </tr>
+  <tr>
+    <th>Descripción:</th>
+    <td>Crear un tag y luego eliminar todo el contenido de la DB desde settings - labs - delete all content y finalmente verificar que no hayan tags listados.</td>
+  </tr>
+</table>
+
+### Resultados cypress
+### Resultados ghosts
