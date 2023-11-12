@@ -1,0 +1,26 @@
+# Funcionalidad F4: Tags
+
+
+## Caso F3.1: Crear post:
+
+<table>
+  <tr>
+    <th>Escenario de prueba:</th>
+    <td>Crear un tag</td>
+  </tr>
+  <tr>
+    <th>Hecho por:</th>
+    <td>Angel Ras</td>
+  </tr>
+  <tr>
+    <th>Objetivo:</th>
+    <td>Verificar que al crear un tag este se crea sin errores y se muestre en la lista de tags</td>
+  </tr>
+  <tr>
+    <th>Descripción:</th>
+    <td>Crear un tag nuevo y guardarlo exitosamente, finalmente verificar que se encuentre listado</td>
+  </tr>
+</table>
+
+### Resultados cypress
+### Resultados ghosts
