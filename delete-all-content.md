@@ -1,7 +1,7 @@
 # Funcionalidad F5: Settings
 
 
-## Caso F4.4: Delete all content:
+## Caso F5.2: Delete all content:
 
 <table>
   <tr>
