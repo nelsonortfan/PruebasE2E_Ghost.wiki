@@ -1,7 +1,6 @@
-# Funcionalidad FX: XXX
+# Funcionalidad F5: Settings
 
-
-## Caso FX.X: XXX:
+## Caso F5.4: Cambiar título site:
 
 <table>
   <tr>
