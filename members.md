@@ -28,9 +28,9 @@ Exitosos
 
 ### Resultados Kraken
 Exitosos
-![Report F1 4 Kraken_page-0001](https://github.com/nelsonortfan/PruebasE2E_Ghost/assets/142345624/8959783c-1bed-46a1-ac4e-499a66e87fe2)
-![Report F1 4 Kraken_page-0002](https://github.com/nelsonortfan/PruebasE2E_Ghost/assets/142345624/03ac0140-5977-481f-9602-1ec9a34b894c)
-![Report F1 4 Kraken_page-0003](https://github.com/nelsonortfan/PruebasE2E_Ghost/assets/142345624/656ec129-0acf-4a4c-8444-066d2a8e0092)
+![Report F1 1 Kraken_page-0001](https://github.com/nelsonortfan/PruebasE2E_Ghost/assets/142345624/e27c02cc-5bfc-415c-adbe-b01c016ab769)
+![Report F1 1 Kraken_page-0002](https://github.com/nelsonortfan/PruebasE2E_Ghost/assets/142345624/00f435a4-095f-4af3-93f2-7611312a0400)
+![Report F1 1 Kraken_page-0003](https://github.com/nelsonortfan/PruebasE2E_Ghost/assets/142345624/b0cdba64-fff2-47db-babd-67de8986ba6c)
 
 
 ## Caso F1.2: Importar miembros:
