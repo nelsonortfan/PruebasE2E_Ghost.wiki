@@ -23,4 +23,7 @@
 </table>
 
 ### Resultados cypress
+![image](https://github.com/nelsonortfan/PruebasE2E_Ghost/assets/142318127/8bd6b086-910c-4690-8cbd-faca1391cff0)
+
+
 ### Resultados ghosts
