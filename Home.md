@@ -15,6 +15,6 @@
 | [F4: Tags](tags)|F4.4: Crear 3 tags, 1 internos y 2 públicos, luego filtrar los tags existentes por tipo y verificar que haya el número correcto por tipo listado|Si|Si|Angel Racini |
 | [F4: Tags](tags)|F4.5: Crear un tag con elementos inválidos y verificar errores, finalmente verificar que no se encuentre listado|Si|Si|Angel Racini |
 | [F5: Settings](settings)|F5.1: En configuración(Email newsletter) llenar el formulario de mailgun, verificar que se guarda| | |  Jairo Bernal |
-| [F5: Settings](settings)|F5.2: Crear un tag y luego eliminar todo el contenido de la DB desde settings - labs - delete all content y finalmente verificar que no hayan tags listados | Si| Si |  Angel Racini |
+| [F5: Settings](settings)|F5.2: Crear un tag y luego eliminar todo el contenido de la DB desde settings - labs - delete all content y finalmente verificar que no hayan tags listados| Si| Si |  Angel Racini |
 | [F5: Settings](settings)|| | |  |
 
