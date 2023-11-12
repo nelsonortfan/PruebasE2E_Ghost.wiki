@@ -14,7 +14,7 @@
   </tr>
   <tr>
     <th>Objetivo:</th>
-    <td></td>
+    <td>Observar que una pagina se crea de manera automática con una herramienta de pruebas E2E</td>
   </tr>
   <tr>
     <th>Descripción:</th>
@@ -23,4 +23,7 @@
 </table>
 
 ### Resultados cypress
+
+![imagen](https://github.com/nelsonortfan/PruebasE2E_Ghost/assets/98657762/26888992-9d3f-4fb1-9c6c-aefbe87a7eee)
+
 ### Resultados ghosts
