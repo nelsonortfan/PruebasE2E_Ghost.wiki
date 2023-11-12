@@ -4,7 +4,7 @@
 | Funcionalidad   | Escenario de prueba | Pruebas Cypress | Pruebas Kraken | Responsable |
 | ----------- | ----------- | ----------- |----------- | ----------- |
 | [F1: Members](members)|||| Juan Ardila |
-| [F2: Pages](pages)|[F2.1: Crear page]()||| Nelson Ortiz|
+| [F2: Pages](pages)|[F2.1: Crear page](https://github.com/nelsonortfan/PruebasE2E_Ghost/wiki/crear-page)||| Nelson Ortiz|
 | [F2: Pages](pages)|||| Nelson Ortiz|
 | [F2: Pages](pages)|||| Nelson Ortiz|
 | [F2: Pages](pages)|||| Nelson Ortiz|
