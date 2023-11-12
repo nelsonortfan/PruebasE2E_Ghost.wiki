@@ -115,6 +115,7 @@ Exitoso
 
 ### Resultados cypress
 Exitoso
+![Captura de pantalla 2023-11-12 a la(s) 6 45 44 p  m](https://github.com/nelsonortfan/PruebasE2E_Ghost/assets/142345624/7df1be35-d6fd-4252-babc-2b034727de31)
 
 
 ### Resultados kraken
