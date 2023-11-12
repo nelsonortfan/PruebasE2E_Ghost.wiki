@@ -14,7 +14,7 @@
   </tr>
   <tr>
     <th>Objetivo:</th>
-    <td>Verificar que al crear un tag este se crea sin errores y se muestre en la lista de tags</td>
+    <td>Verificar que al editar un tag creado, este se muestre en la lista con los nuevos nuevos valores</td>
   </tr>
   <tr>
     <th>Descripción:</th>
