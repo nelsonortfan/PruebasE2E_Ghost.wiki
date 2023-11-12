@@ -4,10 +4,10 @@
 | Funcionalidad   | Escenario de prueba | Pruebas Cypress | Pruebas Kraken | Responsable |
 | ----------- | ----------- | ----------- |----------- | ----------- |
 | [F1: Members](members)|||| Juan Ardila |
-| [F2: Pages](pages)|[F2.1: Crear page](https://github.com/nelsonortfan/PruebasE2E_Ghost/wiki/crear-page) Crear una nueva Page con titulo y descripción por parte del usuario||Si| Nelson Ortiz|
-| [F2: Pages](pages)|[F2.2: Actualizar page] Actualizar una page creada por el usuario cambiando el titulo que coloco inicialmente||Si| Nelson Ortiz|
-| [F2: Pages](pages)|[F2.3: Eliminar page] Eliminar una page del usuario creada con anterioridad||Si| Nelson Ortiz|
-| [F2: Pages](pages)|[F2.4: Crear page con titulo repetido] Crear 2 paginas seguidas con el mismo titulo para validar que este campo no es un único||Si| Nelson Ortiz|
+| [F2: Pages](pages)|[F2.1: Crear page](https://github.com/nelsonortfan/PruebasE2E_Ghost/wiki/crear-page) Crear una nueva Page con titulo y descripción por parte del usuario|Si|Si| Nelson Ortiz|
+| [F2: Pages](pages)|[F2.2: Actualizar page] Actualizar una page creada por el usuario cambiando el titulo que coloco inicialmente|Si|Si| Nelson Ortiz|
+| [F2: Pages](pages)|[F2.3: Eliminar page] Eliminar una page del usuario creada con anterioridad|Si|Si| Nelson Ortiz|
+| [F2: Pages](pages)|[F2.4: Crear page con titulo repetido] Crear 2 paginas seguidas con el mismo titulo para validar que este campo no es un único|Si|Si| Nelson Ortiz|
 | [F3: Posts](posts)|[F3.1: Crear post](posts#caso-f31-crear-post) |Si|Si| Jairo Bernal |
 | [F3: Posts](posts)|[F3.2: Modificar un post](posts#caso-f32-modificar-post)|Si|Si| Jairo Bernal |
 | [F3: Posts](posts)|[F3.3: Eliminar un post](posts#caso-f33-eliminar-post)|Si|Si| Jairo Bernal |
