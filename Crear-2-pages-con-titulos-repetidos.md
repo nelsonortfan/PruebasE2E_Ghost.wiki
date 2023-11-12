@@ -22,9 +22,14 @@
   </tr>
 </table>
 
-### Resultados cypress
+### Resultados Cypress
 
 ![imagen](https://github.com/nelsonortfan/PruebasE2E_Ghost/assets/98657762/f8253748-602c-4ea1-8e78-f0e5b37ce244)
 
 
-### Resultados ghosts
+### Resultados Kraken
+
+![imagen](https://github.com/nelsonortfan/PruebasE2E_Ghost/assets/98657762/a1b9efb3-2dde-45b9-b8b4-af32e7be12f8)
+
+![imagen](https://github.com/nelsonortfan/PruebasE2E_Ghost/assets/98657762/448292dc-eef7-4626-b8eb-f74a839478f1)
+
