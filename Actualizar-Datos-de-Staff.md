@@ -31,7 +31,8 @@
 
 ### Resultados Kraken
 
-![imagen](https://github.com/nelsonortfan/PruebasE2E_Ghost/assets/98657762/abecb7f0-58b9-4522-80a2-70c459fe97d4)
+![imagen](https://github.com/nelsonortfan/PruebasE2E_Ghost/assets/98657762/33951e17-c7db-48a9-94c1-c7632bbef5c0)
 
-![imagen](https://github.com/nelsonortfan/PruebasE2E_Ghost/assets/98657762/ecef5eb7-3332-476c-8554-caf472ef68a8)
+![imagen](https://github.com/nelsonortfan/PruebasE2E_Ghost/assets/98657762/f2864c86-3a0c-4806-860c-36f6649afbf9)
+
 
