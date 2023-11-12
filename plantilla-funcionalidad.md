@@ -22,5 +22,5 @@
   </tr>
 </table>
 
-### Resultados cypress
-### Resultados ghosts
+### Resultados Cypress
+### Resultados Kraken
