@@ -1,20 +1,24 @@
-# Funcionalidad x
+# Funcionalidad FX: XXX
 
 
-## Caso x: Nombre:
+## Caso FX.X: XXX:
 
 <table>
   <tr>
     <th>Escenario de prueba:</th>
-    <td>Banana</td>
+    <td>xxx</td>
   </tr>
   <tr>
     <th>Hecho por:</th>
-    <td></td>
+    <td>xxx</td>
   </tr>
   <tr>
-    <th>objetivo:</th>
-    <td></td>
+    <th>Objetivo:</th>
+    <td>xxx</td>
+  </tr>
+  <tr>
+    <th>Descripción:</th>
+    <td>xxx</td>
   </tr>
 </table>
 
