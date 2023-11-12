@@ -14,7 +14,7 @@
   </tr>
   <tr>
     <th>Objetivo:</th>
-    <td>Verificar que al editar un tag creado, este se muestre en la lista con los nuevos nuevos valores</td>
+    <td>Verificar que al eliminar todo el contenido desde settings este se borre correctamente</td>
   </tr>
   <tr>
     <th>Descripción:</th>
