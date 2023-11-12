@@ -5,8 +5,8 @@
 | ----------- | ----------- | ----------- |----------- | ----------- |
 | [F1: Members](members)| [F1.1: Agregar un miembro](members#caso-f11-crear-miembro)|Sí|Sí| Juan Ardila |
 | [F1: Members](members)|[F1.2: Importar miembros](members#caso-f12-importar-miembros)|Si|No| Juan Ardila |
-| [F1: Members](members)|[F1.3: Buscar miembros](members#caso-f13)|Si|Si| Juan Ardila |
-| [F1: Members](members)|[F1.4: Filtrar miembros](members#caso-f14)|Si|Si| Juan Ardila |
+| [F1: Members](members)|[F1.3: Buscar miembros](members#caso-f13-buscar-nombre-de-miembro-por-buscador)|Si|Si| Juan Ardila |
+| [F1: Members](members)|[F1.4: Filtrar miembros](members#caso-f14-buscar-miembro-por-filtro-usando-email)|Si|Si| Juan Ardila |
 | F2: Pages|[F2.1: Crear page](https://github.com/nelsonortfan/PruebasE2E_Ghost/wiki/crear-page) Crear una nueva Page con titulo y descripción por parte del usuario|Si|Si| Nelson Ortiz|
 | F2: Pages|[F2.2: Actualizar page](https://github.com/nelsonortfan/PruebasE2E_Ghost/wiki/Actualizar-Page) Actualizar una page creada por el usuario cambiando el titulo que coloco inicialmente|Si|Si| Nelson Ortiz|
 | F2: Pages|[F2.3: Eliminar page](https://github.com/nelsonortfan/PruebasE2E_Ghost/wiki/Eliminar-Page) Eliminar una page del usuario creada con anterioridad|Si|Si| Nelson Ortiz|
