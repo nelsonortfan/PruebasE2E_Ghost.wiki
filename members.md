@@ -56,6 +56,7 @@ Exitosos
 
 ### Resultados cypress
 Exitoso
+![Captura de pantalla 2023-11-12 a la(s) 6 43 48 p  m](https://github.com/nelsonortfan/PruebasE2E_Ghost/assets/142345624/c78bebf5-175b-422a-9078-8b11d8b7a14f)
 
 
 ## Caso F1.3: Buscar nombre de miembro por buscador:
