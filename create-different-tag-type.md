@@ -1,7 +1,7 @@
 # Funcionalidad F4: Tags
 
 
-## Caso F4.2: Crear tags de diferente tipo:
+## Caso F4.4: Crear tags de diferente tipo:
 
 <table>
   <tr>
