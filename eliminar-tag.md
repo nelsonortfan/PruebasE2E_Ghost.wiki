@@ -1,7 +1,7 @@
 # Funcionalidad F4: Tags
 
 
-## Caso F4.2: Eliminar un tag:
+## Caso F4.3: Eliminar un tag:
 
 <table>
   <tr>
