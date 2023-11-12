@@ -6,7 +6,7 @@
 <table>
   <tr>
     <th>Escenario de prueba:</th>
-    <td>Crear Page</td>
+    <td>Actualizar Page</td>
   </tr>
   <tr>
     <th>Hecho por:</th>
