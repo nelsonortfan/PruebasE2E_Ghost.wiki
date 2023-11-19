@@ -26,6 +26,16 @@
 | F5: Settings|[F5.4](change-title) Cambiar el título del site de Ghost|Sí|Sí| Juan Andrés Ardila |
 
 
+# Ventajas y desventajas VTR
+
+| Herramienta      | Ventajas | Desventajas |
+| ----------- | ----------- | ----------- |
+| Resemble JS     | <ul> <li>Documentación extensiva</li><li>Ecosistema desarrollado</li><li>Uso de chai y jquery</li></ul>|<ul><li>Solo personas que conozcan el código pueden interpretar que se está haciendo </li><li>Solo pruebas web</li></ul>|
+| Backstop JS  | <ul><li>Tests descriptivos y documentados ya que se expresan en lenguaje natural </li><li>Es más flexible en cuanto al uso de librerías adicionales para el desarrollo de los test.</li></ul> |<ul><li>Documentación pobre</li><li>La configuración inicial requerida para ejecutarse es algo compleja y puede variar entre SO</li></ul>|
+
+
+
+
 # Ventajas y desventajas
 
 | Herramienta      | Ventajas | Desventajas |
