@@ -106,3 +106,56 @@ https://github.com/nelsonortfan/PruebasE2E_Ghost/assets/10744050/ad628bf1-069b-4
 https://github.com/nelsonortfan/PruebasE2E_Ghost/assets/10744050/e2d09cf7-4994-4138-9968-6cca4a002c14
 
 
+
+## Caso F3.3: Eliminar Post:
+
+<table>
+  <tr>
+    <th>Escenario de prueba:</th>
+    <td>Eliminar Post</td>
+  </tr>
+  <tr>
+    <th>Hecho por:</th>
+    <td>Jairo Bernal</td>
+  </tr>
+  <tr>
+    <th>Objetivo:</th>
+    <td>Probar un post eliminado no se vuelve a ver en el administrador.</td>
+  </tr>
+  <tr>
+    <th>Descripción:</th>
+    <td>Con un post existente eliminarlo asegurase que no se ve en la lista de posts.</td>
+  </tr>
+</table>
+
+### Resultados cypress
+Exitoso
+![image](https://github.com/nelsonortfan/PruebasE2E_Ghost/assets/10744050/9c36bbb0-45a6-4bfb-bffd-a09c8f032c76)
+
+https://uniandes-my.sharepoint.com/:v:/g/personal/ji_bernal27_uniandes_edu_co/EbzzQ5eXBPFDsgdHbglueoMBqHQ4RrWDB10As7suEBXjDQ?e=iT5Snf&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZyIsInJlZmVycmFsQXBwUGxhdGZvcm0iOiJXZWIiLCJyZWZlcnJhbE1vZGUiOiJ2aWV3In19
+## Caso F3.4: Listar Posts:
+
+<table>
+  <tr>
+    <th>Escenario de prueba:</th>
+    <td>Listar Posts</td>
+  </tr>
+  <tr>
+    <th>Hecho por:</th>
+    <td>Jairo Bernal</td>
+  </tr>
+  <tr>
+    <th>Objetivo:</th>
+    <td>Verificar el listado de posts</td>
+  </tr>
+  <tr>
+    <th>Descripción:</th>
+    <td>Creando dos posts en draf y 2 publicados verrificarverificar el orden.</td>
+  </tr>
+</table>
+
+### Resultados cypress
+Exitoso
+
+https://github.com/nelsonortfan/PruebasE2E_Ghost/assets/10744050/d3bce3bf-31a2-47b9-ac03-0658ee143366
+
