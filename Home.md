@@ -1,53 +1,48 @@
 # Funcionalidades a probar 
 
 
-| Funcionalidad   | Escenario de prueba | Pruebas Cypress | Pruebas Kraken | Responsable | Ghost V3 |
-| ----------- | ----------- | ----------- |----------- | ----------- | ----------- |
+| Funcionalidad   | Escenario de prueba | Pruebas Cypress | Pruebas Kraken | Responsable |
+| ----------- | ----------- | ----------- |----------- | ----------- |
 | [F1: Members](members)| [F1.1: Agregar un miembro](members#caso-f11-crear-miembro)|Sí|Sí| Juan Andrés Ardila |
-| [F1: Members](members)|[F1.2: Importar miembros](members#caso-f12-importar-miembros)|Si|No| Juan Andrés Ardila ||
-| [F1: Members](members)|[F1.3: Buscar miembros](members#caso-f13-buscar-nombre-de-miembro-por-buscador)|Si|Si| Juan Andrés Ardila ||
-| [F1: Members](members)|[F1.4: Filtrar miembros](members#caso-f14-buscar-miembro-por-filtro-usando-email)|Si|Si| Juan Andrés Ardila ||
-| F2: Pages|[F2.1: Crear page](https://github.com/nelsonortfan/PruebasE2E_Ghost/wiki/crear-page) Crear una nueva Page con titulo y descripción por parte del usuario|Si|Si| Nelson Ortiz||
-| F2: Pages|[F2.2: Actualizar page](https://github.com/nelsonortfan/PruebasE2E_Ghost/wiki/Actualizar-Page) Actualizar una page creada por el usuario cambiando el titulo que coloco inicialmente|Si|Si| Nelson Ortiz||
-| F2: Pages|[F2.3: Eliminar page](https://github.com/nelsonortfan/PruebasE2E_Ghost/wiki/Eliminar-Page) Eliminar una page del usuario creada con anterioridad|Si|Si| Nelson Ortiz||
-| F2: Pages|[F2.4: Crear page con titulo repetido](https://github.com/nelsonortfan/PruebasE2E_Ghost/wiki/Crear-2-pages-con-titulos-repetidos) Crear 2 paginas seguidas con el mismo titulo para validar que este campo no es un único|Si|Si| Nelson Ortiz||
-| [F3: Posts](posts)|[F3.1: Crear post](posts#caso-f31-crear-post) |Si|Si| Jairo Bernal ||
-| [F3: Posts](posts)|[F3.2: Modificar un post](posts#caso-f32-modificar-post)|Si|Si| Jairo Bernal ||
-| [F3: Posts](posts)|[F3.3: Eliminar un post](posts#caso-f33-eliminar-post)|Si|Si| Jairo Bernal ||
-| [F3: Posts](posts)|[F3.4: Listar post](posts#caso-f34-listar-posts)|Si|Si| Jairo Bernal ||
+| [F1: Members](members)|[F1.2: Importar miembros](members#caso-f12-importar-miembros)|Si|No| Juan Andrés Ardila |
+| [F1: Members](members)|[F1.3: Buscar miembros](members#caso-f13-buscar-nombre-de-miembro-por-buscador)|Si|Si| Juan Andrés Ardila |
+| [F1: Members](members)|[F1.4: Filtrar miembros](members#caso-f14-buscar-miembro-por-filtro-usando-email)|Si|Si| Juan Andrés Ardila |
+| F2: Pages|[F2.1: Crear page](https://github.com/nelsonortfan/PruebasE2E_Ghost/wiki/crear-page) Crear una nueva Page con titulo y descripción por parte del usuario|Si|Si| Nelson Ortiz|
+| F2: Pages|[F2.2: Actualizar page](https://github.com/nelsonortfan/PruebasE2E_Ghost/wiki/Actualizar-Page) Actualizar una page creada por el usuario cambiando el titulo que coloco inicialmente|Si|Si| Nelson Ortiz|
+| F2: Pages|[F2.3: Eliminar page](https://github.com/nelsonortfan/PruebasE2E_Ghost/wiki/Eliminar-Page) Eliminar una page del usuario creada con anterioridad|Si|Si| Nelson Ortiz|
+| F2: Pages|[F2.4: Crear page con titulo repetido](https://github.com/nelsonortfan/PruebasE2E_Ghost/wiki/Crear-2-pages-con-titulos-repetidos) Crear 2 paginas seguidas con el mismo titulo para validar que este campo no es un único|Si|Si| Nelson Ortiz|
+| [F3: Posts](posts)|[F3.1: Crear post](posts#caso-f31-crear-post) |Si|Si| Jairo Bernal |
+| [F3: Posts](posts)|[F3.2: Modificar un post](posts#caso-f32-modificar-post)|Si|Si| Jairo Bernal |
+| [F3: Posts](posts)|[F3.3: Eliminar un post](posts#caso-f33-eliminar-post)|Si|Si| Jairo Bernal |
+| [F3: Posts](posts)|[F3.4: Listar post](posts#caso-f34-listar-posts)|Si|Si| Jairo Bernal |
 | F4: Tags|[F4.1](crear-tags): Crear un tag nuevo y guardarlo exitosamente, finalmente verificar que se encuentre listado|Si|Si|Angel Racini |
-| F4: Tags|[F4.2](editar-tag): Editar un tag ya existente, cambiar el nombre y verificar que se encuentre listado con el nuevo nombre|Si|Si|Angel Racini ||
-| F4: Tags|[F4.3](eliminar-tag): Crear un tag, verificar que este listado, luego eliminar ese tag  y  verificar que no siga listado|Si|Si|Angel Racini ||
-| F4: Tags|[F4.4](create-different-tag-type): Crear 3 tags, 1 internos y 2 públicos, luego filtrar los tags existentes por tipo y verificar que haya el número correcto por tipo listado|Si|Si|Angel Racini ||
-| F4: Tags|[F4.5](create-invalid-tag): Crear un tag con elementos inválidos y verificar errores, finalmente verificar que no se encuentre listado|Si|Si|Angel Racini ||
+| F4: Tags|[F4.2](editar-tag): Editar un tag ya existente, cambiar el nombre y verificar que se encuentre listado con el nuevo nombre|Si|Si|Angel Racini |
+| F4: Tags|[F4.3](eliminar-tag): Crear un tag, verificar que este listado, luego eliminar ese tag  y  verificar que no siga listado|Si|Si|Angel Racini |
+| F4: Tags|[F4.4](create-different-tag-type): Crear 3 tags, 1 internos y 2 públicos, luego filtrar los tags existentes por tipo y verificar que haya el número correcto por tipo listado|Si|Si|Angel Racini |
+| F4: Tags|[F4.5](create-invalid-tag): Crear un tag con elementos inválidos y verificar errores, finalmente verificar que no se encuentre listado|Si|Si|Angel Racini |
 | F5: Settings|[F5.1](F5.1-Actualizar-configracion-mailgun): En configuración(Email newsletter) llenar el formulario de mailgun, verificar que se guarda|Si | Si|  Jairo Bernal ||
-| F5: Settings|[F5.2](delete-all-content): Crear un tag y luego eliminar todo el contenido de la DB desde settings - labs - delete all content y finalmente verificar que no hayan tags listados| Si| Si |  Angel Racini ||
-| F5: Settings|[F5.3](https://github.com/nelsonortfan/PruebasE2E_Ghost/wiki/Actualizar-Datos-de-Staff) Actualizar la información de las redes sociales y ubicación del Owner en la opción Staff|Si |Si |Nelson Ortiz  ||
-| F5: Settings|[F5.4](change-title) Cambiar el título del site de Ghost|Sí|Sí| Juan Andrés Ardila ||
+| F5: Settings|[F5.2](delete-all-content): Crear un tag y luego eliminar todo el contenido de la DB desde settings - labs - delete all content y finalmente verificar que no hayan tags listados| Si| Si |  Angel Racini |
+| F5: Settings|[F5.3](https://github.com/nelsonortfan/PruebasE2E_Ghost/wiki/Actualizar-Datos-de-Staff) Actualizar la información de las redes sociales y ubicación del Owner en la opción Staff|Si |Si |Nelson Ortiz  |
+| F5: Settings|[F5.4](change-title) Cambiar el título del site de Ghost|Sí|Sí| Juan Andrés Ardila |
 
 # Funcionalidades a probar con VTR
 
-Las 10 funcionalidades a probar en Ghost tanto en la nueva como en la anterior versión son:
+Las 10 funcionalidades a probar en Ghost tanto en la version 5.68 y 3.42:
+| Funcionalidad   | Escenario de prueba | Pruebas Cypress |Responsable |
+| ----------- | ----------- | ----------- |----------- | 
+| F1: Members| [F1.1: Agregar un miembro](Ghost-V3#caso-f11-crear-miembro) |Sí |Juan Andrés Ardila |
+| [F1: Members](members)|[F1.3: Buscar miembros](Ghost-V3#caso-f13-buscar-nombre-de-miembro-por-buscador)|Si| Juan Andrés Ardila |
+| F2: Pages| [F2.1: Crear page](Ghost-V3#caso-f21-crear-page) Crear una nueva Page con titulo y descripción por parte del usuario|Si| Nelson Ortiz|
+| F2: Pages| [F2.3: Eliminar page](Ghost-V3#caso-f23-eliminar-page) Eliminar una page del usuario creada con anterioridad|Si| Nelson Ortiz|
+| [F3: Posts](posts)| [F3.3: Eliminar un post](Ghost-V3#caso-f33-eliminar-post)|Si| Jairo Bernal |
+| [F3: Posts](posts)|[F3.4: Listar post](Ghost-V3#caso-f34-listar-posts)|Si| Jairo Bernal |
+| F4: Tags|[F4.3 Eliminar tag](Ghost-V3#caso-f43-eliminar-un-tag): Crear un tag, verificar que este listado, luego eliminar ese tag  y  verificar que no siga listado|Si|Angel Racini |
+| F4: Tags|[F4.5 Crear Tag Invalido](Ghost-V3#caso-f45-crear-tags-con-campos-invalidos): Crear un tag con elementos inválidos y verificar errores, finalmente verificar que no se encuentre listado|Si|Angel Racini |
+| F5: Settings|[F5.3 Staff Network Social ](Ghost-V3#caso-f54-cambiar-título-site) Actualizar la información de las redes sociales y ubicación del Owner en la opción Staff|Si |Nelson Ortiz  |
+ | F5: Settings|[F5.4 Cambiar el título del site de Ghost](Ghost-V3#caso-f54-cambiar-título-site) Cambiar el título del site de Ghost|Sí| Juan Andrés Ardila |
+ 
 
- [F1.1: Agregar un miembro](Ghost-V3#caso-f11-crear-miembro) 
-
- [F1.3: Buscar miembros](Ghost-V3#caso-f13-buscar-nombre-de-miembro-por-buscador)
-
- [F2.1: Crear page](Ghost-V3#caso-f21-crear-page)
-
- [F2.3: Eliminar page](Ghost-V3#caso-f23-eliminar-page)
-
- [F3.3: Eliminar un post](Ghost-V3#caso-f33-eliminar-post)
-
- [F3.4: Listar post](Ghost-V3#caso-f34-listar-posts)
-
- [F4.3 Eliminar tag](Ghost-V3#caso-f43-eliminar-un-tag)
-
- [F4.5 Crear Tag Invalido](Ghost-V3#caso-f45-crear-tags-con-campos-invalidos)
-
- [F5.3 Staff Network Social ](Ghost-V3#caso-f54-cambiar-título-site)
-
- [F5.4 Cambiar el título del site de Ghost](Ghost-V3#caso-f54-cambiar-título-site) 
+  
 
 # Ventajas y desventajas VTR
 
