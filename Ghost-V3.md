@@ -210,7 +210,7 @@ https://github.com/nelsonortfan/PruebasE2E_Ghost/assets/10744050/227c71f7-3515-4
 
 https://github.com/nelsonortfan/PruebasE2E_Ghost/assets/10744050/1ef7875d-176a-44e4-b6d1-f0e5e4a1a218
 
-Caso F5.3: Actualizar Datos de Staff:
+## Caso F5.3: Actualizar Datos de Staff:
 
 <table>
   <tr>
