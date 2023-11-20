@@ -29,25 +29,25 @@
 
 Las 10 funcionalidades a probar en Ghost tanto en la nueva como en la anterior versión son:
 
- [F1.1: Agregar un miembro](members#caso-f11-crear-miembro) 
+ [F1.1: Agregar un miembro](Ghost-V3#caso-f11-crear-miembro) 
 
- [F1.3: Buscar miembros](members#caso-f13-buscar-nombre-de-miembro-por-buscador)
+ [F1.3: Buscar miembros](Ghost-V3#caso-f13-buscar-nombre-de-miembro-por-buscador)
 
- [F2.1: Crear page](https://github.com/nelsonortfan/PruebasE2E_Ghost/wiki/crear-page)
+ [F2.1: Crear page](Ghost-V3#caso-f21-crear-page)
 
- [F2.3: Eliminar page](https://github.com/nelsonortfan/PruebasE2E_Ghost/wiki/Eliminar-Page)
+ [F2.3: Eliminar page](Ghost-V3#caso-f23-eliminar-page)
 
- [F3.3: Eliminar un post](posts#caso-f33-eliminar-post)
+ [F3.3: Eliminar un post](Ghost-V3#caso-f33-eliminar-post)
 
- [F3.4: Listar post](posts#caso-f34-listar-posts)
+ [F3.4: Listar post](Ghost-V3#caso-f34-listar-posts)
 
- [F4.3 Eliminar tag](eliminar-tag)
+ [F4.3 Eliminar tag](Ghost-V3#caso-f43-eliminar-un-tag)
 
- [F4.5 Crear Tag Invalido](create-invalid-tag)
+ [F4.5 Crear Tag Invalido](Ghost-V3#caso-f45-crear-tags-con-campos-invalidos)
 
- [F5.3 Staff Network Social ](https://github.com/nelsonortfan/PruebasE2E_Ghost/wiki/Actualizar-Datos-de-Staff)
+ [F5.3 Staff Network Social ](Ghost-V3#caso-f54-cambiar-título-site)
 
- [F5.4 Cambiar el título del site de Ghost](change-title) 
+ [F5.4 Cambiar el título del site de Ghost](Ghost-V3#caso-f54-cambiar-título-site) 
 
 # Ventajas y desventajas VTR
 
