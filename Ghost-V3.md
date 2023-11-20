@@ -159,3 +159,55 @@ Exitoso
 
 https://github.com/nelsonortfan/PruebasE2E_Ghost/assets/10744050/d3bce3bf-31a2-47b9-ac03-0658ee143366
 
+## Caso F4.3: Eliminar un tag:
+
+<table>
+  <tr>
+    <th>Escenario de prueba:</th>
+    <td>Eliminar un tag</td>
+  </tr>
+  <tr>
+    <th>Hecho por:</th>
+    <td>Angel Racini</td>
+  </tr>
+  <tr>
+    <th>Objetivo:</th>
+    <td>Verificar que al eliminar un tag este se borre correctamente y no siga listado</td>
+  </tr>
+  <tr>
+    <th>Descripción:</th>
+    <td>Crear un tag, verificar que este listado, luego eliminar ese tag  y  verificar que no siga listado</td>
+  </tr>
+</table>
+
+### Resultados cypress
+
+https://github.com/nelsonortfan/PruebasE2E_Ghost/assets/10744050/227c71f7-3515-4143-910a-46cf50acaee8
+
+
+## Caso F4.5: Crear tags con campos invalidos:
+
+<table>
+  <tr>
+    <th>Escenario de prueba:</th>
+    <td>Crear tags con campos invalidos</td>
+  </tr>
+  <tr>
+    <th>Hecho por:</th>
+    <td>Angel Racini</td>
+  </tr>
+  <tr>
+    <th>Objetivo:</th>
+    <td>Verificar que al crear diferentes tipos de tags estos se listen en su seccion correspondiente</td>
+  </tr>
+  <tr>
+    <th>Descripción:</th>
+    <td>Crear un tag con elementos inválidos y verificar errores, finalmente verificar que no se encuentre listado</td>
+  </tr>
+</table>
+
+### Resultados cypress
+
+https://github.com/nelsonortfan/PruebasE2E_Ghost/assets/10744050/1ef7875d-176a-44e4-b6d1-f0e5e4a1a218
+
+
