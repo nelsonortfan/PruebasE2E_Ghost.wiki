@@ -210,4 +210,59 @@ https://github.com/nelsonortfan/PruebasE2E_Ghost/assets/10744050/227c71f7-3515-4
 
 https://github.com/nelsonortfan/PruebasE2E_Ghost/assets/10744050/1ef7875d-176a-44e4-b6d1-f0e5e4a1a218
 
+Caso F5.3: Actualizar Datos de Staff:
+
+<table>
+  <tr>
+    <th>Escenario de prueba:</th>
+    <td>Actualizar Datos de Staff</td>
+  </tr>
+  <tr>
+    <th>Hecho por:</th>
+    <td>Nelson Ortiz</td>
+  </tr>
+  <tr>
+    <th>Objetivo:</th>
+    <td>Actualizar información de redes sociales del Owner de la aplicación usando una herramienta de pruebas automáticas E2E</td>
+  </tr>
+  <tr>
+    <th>Descripción:</th>
+    <td>Ingresar a los settings del Owner, actualizar la location, el sitio web y la pagina de facebook</td>
+  </tr>
+</table>
+
+
+
+### Resultados Cypress
+
+
+https://github.com/nelsonortfan/PruebasE2E_Ghost/assets/10744050/1978cea1-d3db-4e45-84a0-a3ae34980d0b
+
+
+## Caso F5.4: Cambiar título site:
+
+<table>
+  <tr>
+    <th>Escenario de prueba:</th>
+    <td>Cambiar título site</td>
+  </tr>
+  <tr>
+    <th>Hecho por:</th>
+    <td>Juan Andrés Ardila</td>
+  </tr>
+  <tr>
+    <th>Objetivo:</th>
+    <td>Mostrar flujo de cambio de título del site de Ghost</td>
+  </tr>
+  <tr>
+    <th>Descripción:</th>
+    <td>Cambiar el título del site de Ghost y verificar que se haya guardado correctamente.</td>
+  </tr>
+</table>
+
+### Resultados Cypress
+Exitoso
+
+https://github.com/nelsonortfan/PruebasE2E_Ghost/assets/10744050/f9a2e7b5-a643-4178-85fc-2fee96357fe2
+
 
