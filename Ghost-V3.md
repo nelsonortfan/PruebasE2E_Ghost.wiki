@@ -53,4 +53,56 @@ Exitosos
 
 https://uniandes-my.sharepoint.com/:v:/g/personal/ji_bernal27_uniandes_edu_co/EVkmZWW3KLZKi96E3qUgsbwBg9zCMR_MG8xrYTxakrurBA?e=NfWI0D&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZyIsInJlZmVycmFsQXBwUGxhdGZvcm0iOiJXZWIiLCJyZWZlcnJhbE1vZGUiOiJ2aWV3In19
 
+## Caso F2.1: Crear page:
+
+<table>
+  <tr>
+    <th>Escenario de prueba:</th>
+    <td>Crear Page</td>
+  </tr>
+  <tr>
+    <th>Hecho por:</th>
+    <td>Nelson Ortiz</td>
+  </tr>
+  <tr>
+    <th>Objetivo:</th>
+    <td>Observar que una pagina se crea de manera automática con una herramienta de pruebas E2E</td>
+  </tr>
+  <tr>
+    <th>Descripción:</th>
+    <td>Crear una page con titulo y descripción, publicarlo y asegurase que este en la lista de pages.</td>
+  </tr>
+</table>
+
+
+### Resultados Cypress
+
+https://github.com/nelsonortfan/PruebasE2E_Ghost/assets/10744050/ad628bf1-069b-47b8-ac24-721cd2534b51
+
+
+
+## Caso F2.3: Eliminar page:
+
+<table>
+  <tr>
+    <th>Escenario de prueba:</th>
+    <td>Eliminar Page</td>
+  </tr>
+  <tr>
+    <th>Hecho por:</th>
+    <td>Nelson Ortiz</td>
+  </tr>
+  <tr>
+    <th>Objetivo:</th>
+    <td>Observar que una pagina creada es eliminada de manera automática con una herramienta de pruebas E2E</td>
+  </tr>
+  <tr>
+    <th>Descripción:</th>
+    <td>Eliminar una page que ya fue creada con titulo y descripción, publicarlo y asegurase que no este en la lista de pages.</td>
+  </tr>
+</table>
+
+### Resultados Cypress
+https://github.com/nelsonortfan/PruebasE2E_Ghost/assets/10744050/e2d09cf7-4994-4138-9968-6cca4a002c14
+
 
