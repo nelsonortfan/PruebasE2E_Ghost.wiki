@@ -47,6 +47,131 @@ Los posts no deben tener una correlación estrecha entre sus campos por lo cual 
 |Pool de datos (pseudo) aleatorio dinámico|Se usó para probar cómo se comporta la aplicación con una gran cantidad de elementos bajo un esquema predefinido, ya que permite probar o inyectar múltiples instancias en muy corto tiempo y como ventaja añadida, con diferentes combinaciones de inputs para los campos, esto se uso mas que todo para crear y revisar que se listen correctamente muchos elementos creados de manera seguida sin que falle la aplicación.|
 |Aleatorios|Se usó para validar campos que no necesitan información contextual, y que en su mayoría son casi todos los formularios dentro de la funcionalidad tags, además, para validar carga de imágenes de diferentes tamaños y formatos también es supremamente útil. |
 
+# Funcionalidades a probar Semana 7
+
+|Funcionalidad|Escenario de prueba                                                                              |Pruebas Cypress|Estrategia de generacion de datos                              |Responsable |
+|-------------|-------------------------------------------------------------------------------------------------|---------------|---------------------------------------------------------------|------------|
+|Posts        |F3.1 Crear posts                                                                                 |Si             |Pool de Datos a-Priori                                         |Jairo Bernal|
+|Posts        |F3.2  Editar post publicado                                                                      |Si             |Escenario Aleatorio                                            |Jairo Bernal|
+|Posts        |F3.3  Eliminar posts                                                                             |Si             |Escenario Aleatorio                                            |Jairo Bernal|
+|Posts        |F3.4 Listar posts on dashboard                                                                   |Si             |Pool de datos (pseudo) aleatorio dinámico                      |Jairo Bernal|
+|Posts        |F3.5 Crear post con titutlo largo                                                                |Si             |Escenario Aleatorio                                            |Jairo Bernal|
+|Posts        |F3.6 Crear posts as featured                                                                     |Si             |Pool de datos (pseudo) aleatorio dinámico                      |Jairo Bernal|
+|Posts        |F3.7 Verificar featured post se ve en el sitio                                                   |Si             |Pool de Datos a-Priori                                         |Jairo Bernal|
+|Posts        |F3.8 Crear posts con tags                                                                        |Si             |Escenario Aleatorio                                            |Jairo Bernal|
+|Posts        |F3.9 Crear post con imagen                                                                       |Si             |Pool de Datos a-Priori                                         |Jairo Bernal|
+|Posts        |F3.10 Crear post con embed youtube                                                               |Si             |Pool de Datos a-Priori                                         |Jairo Bernal|
+|Posts        |F3.11 Crear post con embed youtube link invalido                                                 |Si             |Escenario Aleatorio                                            |Jairo Bernal|
+|Posts        |F3.12 Unpublish post                                                                             |Si             |Escenario Aleatorio                                            |Jairo Bernal|
+|Posts        |F3.13 Publish draft post                                                                         |Si             |Escenario Aleatorio                                            |Jairo Bernal|
+|Posts        |F3.14 Crear post con acceso                                                                      |Si             |Escenario Aleatorio y Pool de Datos a-Priori                   |Jairo Bernal|
+|Posts        |F3.15 Crear post con metadata                                                                    |Si             |Escenario Aleatorio                                            |Jairo Bernal|
+|Posts        |F3.16 -> 1. Crear post con metadata título invalido                                              |Si             |Escenario Aleatorio                                            |Jairo Bernal|
+|Posts        |F3.16 -> 2. Crear post con metadata descripción invalida                                         |Si             |Escenario Aleatorio                                            |Jairo Bernal|
+|Posts        |F3.17 Crear post con excerpt                                                                     |Si             |Escenario Aleatorio                                            |Jairo Bernal|
+|Posts        |F3.18 Crear post excerpt invalido                                                                |Si             |Escenario Aleatorio                                            |Jairo Bernal|
+|Posts        |F3.19  Filtrar post por acceso                                                                   |Si             |Pool de datos (pseudo) aleatorio dinámico y Escenario Aleatorio|Jairo Bernal|
+|Posts        |F3.20 Post with excerpt se muestra en el sitio                                                   |Si             |Pool de datos (pseudo) aleatorio dinámico                      |Jairo Bernal|
+|Posts        |F3.21 Crear post con x card                                                                      |Si             |Escenario Aleatorio                                            |Jairo Bernal|
+|Posts        |F3.22 -> 1. Crear post con x card título invalido                                                |Si             |Escenario Aleatorio                                            |Jairo Bernal|
+|Posts        |F3.22 -> 2. Crear post con x card descripción invalida                                           |Si             |Escenario Aleatorio                                            |Jairo Bernal|
+|Posts        |F3.23 Crear post con facebook card                                                               |Si             |Escenario Aleatorio                                            |Jairo Bernal|
+|Posts        |F3.24 -> 1. Crear post con facebook card título invalido                                         |Si             |Escenario Aleatorio                                            |Jairo Bernal|
+|Posts        |F3.24 -> 2. Crear post con facebook card descripción invalida                                    |Si             |Escenario Aleatorio                                            |Jairo Bernal|
+|Posts        |F3.23 Crear post con code injection card                                                         |Si             |Escenario Aleatorio                                            |Jairo Bernal|
+|Posts        |F3.25 -> 1. Verificar code injection se muestra correctamente header                             |Si             |Pool de Datos a-Priori                                         |Jairo Bernal|
+|Posts        |F3.25 -> 2. Verificar code injection se muestra correctamente footer                             |Si             |Pool de Datos a-Priori                                         |Jairo Bernal|
+|Pages        |F2.1.newPageGhost                                                                                |Si             |Escenario Aleatorio                                            |Nelson Ortiz|
+|Pages        |F2.2.createFivePagesGhost                                                                        |Si             |Pool de Datos a-Priori                                         |Nelson Ortiz|
+|Pages        |F2.3.pageGhostTitleEmpty                                                                         |Si             |Escenario Aleatorio                                            |Nelson Ortiz|
+|Pages        |F2.4.pageGhostTitleRepeated                                                                      |Si             |Escenario Aleatorio                                            |Nelson Ortiz|
+|Pages        |F2.5.deletePageGhost                                                                             |Si             |Escenario Aleatorio                                            |Nelson Ortiz|
+|Pages        |F2.6.updatePageGhost                                                                             |Si             |Escenario Aleatorio                                            |Nelson Ortiz|
+|Pages        |F2.7.asociateTagWithPageGhost                                                                    |Si             |Escenario Aleatorio                                            |Nelson Ortiz|
+|Pages        |F2.8.updateUrlPageGhost                                                                          |Si             |Escenario Aleatorio                                            |Nelson Ortiz|
+|Pages        |F2.9.updateExcerptWithPageGhost                                                                  |Si             |Escenario Aleatorio                                            |Nelson Ortiz|
+|Pages        |F2.10.excerptMaxWithPageGhost                                                                    |Si             |Escenario Aleatorio                                            |Nelson Ortiz|
+|Pages        |F2.11.updateXTitleWithPageGhost                                                                  |Si             |Escenario Aleatorio                                            |Nelson Ortiz|
+|Pages        |F2.12.updateXDescriptionPageGhost                                                                |Si             |Escenario Aleatorio                                            |Nelson Ortiz|
+|Pages        |F2.13.maxXDescriptionPageGhost                                                                   |Si             |Escenario Aleatorio                                            |Nelson Ortiz|
+|Pages        |F2.14.facebookTitlePageGhost                                                                     |Si             |Escenario Aleatorio                                            |Nelson Ortiz|
+|Pages        |F2.15.facebookDescriptionPageGhost                                                               |Si             |Escenario Aleatorio                                            |Nelson Ortiz|
+|Pages        |F.2.16.maxFacebookDescriptionPageGhost                                                           |Si             |Escenario Aleatorio                                            |Nelson Ortiz|
+|Staff        |F5.3.1ToF5.3.9.changeInfoStaff (update the Bio successfully)                                     |Si             |Pool de datos (pseudo) aleatorio dinámico                      |Nelson Ortiz|
+|Staff        |F5.3.1ToF5.3.9.changeInfoStaff (update the Bio with more of 200 characters)                      |Si             |Pool de datos (pseudo) aleatorio dinámico                      |Nelson Ortiz|
+|Staff        |F5.3.1ToF5.3.9.changeInfoStaff (Update the full Name successfully)                               |Si             |Pool de datos (pseudo) aleatorio dinámico                      |Nelson Ortiz|
+|Staff        |F5.3.1ToF5.3.9.changeInfoStaff (Update the slug successfully)                                    |Si             |Pool de datos (pseudo) aleatorio dinámico                      |Nelson Ortiz|
+|Staff        |F5.3.1ToF5.3.9.changeInfoStaff (Slug with more than two words should not use spaces between them)|Si             |Pool de datos (pseudo) aleatorio dinámico                      |Nelson Ortiz|
+|Staff        |F5.3.1ToF5.3.9.changeInfoStaff (Update the Location successfully)                                |Si             |Pool de datos (pseudo) aleatorio dinámico                      |Nelson Ortiz|
+|Staff        |F5.3.1ToF5.3.9.changeInfoStaff (Update the WebSite of the Staff successfully)                    |Si             |Pool de datos (pseudo) aleatorio dinámico                      |Nelson Ortiz|
+|Staff        |F5.3.1ToF5.3.9.changeInfoStaff (Update the Twitter of the Staff successfully)                    |Si             |Pool de datos (pseudo) aleatorio dinámico                      |Nelson Ortiz|
+|Staff        |F5.3.1ToF5.3.9.changeInfoStaff (Update the Facebook url of the Staff successfully)               |Si             |Pool de datos (pseudo) aleatorio dinámico                      |Nelson Ortiz|
+|Staff        |F5.3.10ToF5.3.14.changePasswordStaff (Change the passwords that do not match)                    |Si             |Pool de Datos a-Priori                                         |Nelson Ortiz|
+|Staff        |F5.3.10ToF5.3.14.changePasswordStaff (Change the passwords that are insecures)                   |Si             |Pool de Datos a-Priori                                         |Nelson Ortiz|
+|Staff        |F5.3.10ToF5.3.14.changePasswordStaff (Change the passwords with less than 10 characters)         |Si             |Pool de Datos a-Priori                                         |Nelson Ortiz|
+|Staff        |F5.3.10ToF5.3.14.changePasswordStaff (Change the passwords with old password empty)              |Si             |Pool de Datos a-Priori                                         |Nelson Ortiz|
+|Staff        |F5.3.10ToF5.3.14.changePasswordStaff (Change the passwords with a wrong old password)            |Si             |Pool de Datos a-Priori                                         |Nelson Ortiz|
+|Tags         |F4.1 - Create new tag with title                                                                 |Si             |Pool de Datos a-Priori                                         |Angel Racini|
+|Tags         |F4.2 - Create an internal tag and should be listed                                               |Si             |Escenario Aleatorio                                            |Angel Racini|
+|Tags         |F4.3 - Create a title with more than 100 characters throws error                                 |Si             |Escenario Aleatorio                                            |Angel Racini|
+|Tags         |F4.4 - Create a description with more than 500 characters throws error                           |Si             |Escenario Aleatorio                                            |Angel Racini|
+|Tags         |F4.5 - Create a valid description then should be showed                                          |Si             |Pool de datos (pseudo) aleatorio dinámico                      |Angel Racini|
+|Tags         |F4.6 - Edit a slug with an invalid one and verify error                                          |Si             |Escenario Aleatorio                                            |Angel Racini|
+|Tags         |F4.7 - Edit a slug and proves that the tag have been saved                                       |Si             |Escenario Aleatorio                                            |Angel Racini|
+|Tags         |F4.8 - Create a tag and assign a different color                                                 |Si             |Escenario Aleatorio                                            |Angel Racini|
+|Tags         |F4.9 - Create a tag and assign a different invalid color                                         |Si             |Escenario Aleatorio                                            |Angel Racini|
+|Tags         |F4.10 - Delete a Tag Successfully                                                                |Si             |Escenario Aleatorio                                            |Angel Racini|
+|Tags         |F4.11 - Upload a valid image successfully                                                        |Si             |Escenario Aleatorio                                            |Angel Racini|
+|Tags         |F4.12 - Upload an invalid image and show error                                                   |Si             |Escenario Aleatorio                                            |Angel Racini|
+|Tags         |F4.13 - Upload an invalid format image and show error                                            |Si             |Escenario Aleatorio                                            |Angel Racini|
+|Tags         |F4.14 - Create a tag with a custom Meta Data                                                     |Si             |Escenario Aleatorio                                            |Angel Racini|
+|Tags         |F4.15 - Create a tag with a invalid custom Meta Data title                                       |Si             |Escenario Aleatorio                                            |Angel Racini|
+|Tags         |F4.16 - Create a tag with a invalid custom Meta Data description                                 |Si             |Escenario Aleatorio                                            |Angel Racini|
+|Tags         |F4.17 - Create a tag with a custom x card successfully                                           |Si             |Escenario Aleatorio                                            |Angel Racini|
+|Tags         |F4.18 - Create a tag with an invalid custom x card title                                         |Si             |Escenario Aleatorio                                            |Angel Racini|
+|Tags         |F4.19 - Create a tag with an invalid custom x card description                                   |Si             |Escenario Aleatorio                                            |Angel Racini|
+|Tags         |F4.20 - Create a tag with a x card and a valid image for this card                               |Si             |Escenario Aleatorio                                            |Angel Racini|
+|Tags         |F4.21 - Create a tag with a x card and an invalid image for this card                            |Si             |Escenario Aleatorio                                            |Angel Racini|
+|Tags         |F4.22 - Create a tag with a x card and an invalid format image for this card                     |Si             |Escenario Aleatorio                                            |Angel Racini|
+|Tags         |F4.17 - Create a tag with a custom facebook card successfully                                    |Si             |Escenario Aleatorio                                            |Angel Racini|
+|Tags         |F4.17 - Create a tag with an invalid tittle for facebook card                                    |Si             |Escenario Aleatorio                                            |Angel Racini|
+|Tags         |F4.25 - Create a tag with an invalid description for facebook card                               |Si             |Escenario Aleatorio                                            |Angel Racini|
+|Tags         |F4.26 - Create a tag with an image for facebook card                                             |Si             |Escenario Aleatorio                                            |Angel Racini|
+|Tags         |F4.27 - Create a tag with an invalid formar image for facebook card                              |Si             |Escenario Aleatorio                                            |Angel Racini|
+|Tags         |F4.28 - Create a tag with a valid format image but incorrect encoding for facebook card          |Si             |Escenario Aleatorio                                            |Angel Racini|
+|Tags         |F4.29 - Create a tag with empty title should show an error                                       |Si             |Escenario Aleatorio                                            |Angel Racini|
+|Tags         |F4.30 - Should exists another button that allows to create tag if there are not elements         |Si             |Escenario Aleatorio                                            |Angel Racini|
+|Members      |F1.1.new_member                                                                                  |Si             |Escenario Aleatorio                                            |Juan Ardila |
+|Members      |F1.2.import_members                                                                              |Si             |A priori                                                       |Juan Ardila |
+|Members      |F1.3.search_member                                                                               |Si             |Escenario Aleatorio                                            |Juan Ardila |
+|Members      |F1.4.filter_member                                                                               |Si             |Escenario Aleatorio                                            |Juan Ardila |
+|Members      |F1.5.delete_member                                                                               |Si             |Escenario Aleatorio                                            |Juan Ardila |
+|Members      |F1.6.delete_all_members                                                                          |Si             |Pool de datos (pseudo) aleatorio dinámico                      |Juan Ardila |
+|Members      |F1.7.filter_member_2_filters                                                                     |Si             |Pool de datos (pseudo) aleatorio dinámico                      |Juan Ardila |
+|Members      |F1.8.bad_name_filter                                                                             |Si             |Escenario Aleatorio                                            |Juan Ardila |
+|Members      |F1.9.bad_email_member                                                                            |Si             |A priori                                                       |Juan Ardila |
+|Members      |F1.10.cancel_new_member                                                                          |Si             |Pool de datos (pseudo) aleatorio dinámico                      |Juan Ardila |
+|Members      |F1.11.add_member_label                                                                           |Si             |Escenario Aleatorio                                            |Juan Ardila |
+|Members      |F1.12.big_member_name                                                                            |Si             |Escenario Aleatorio                                            |Juan Ardila |
+|Members      |F1.13.add_yourself_member                                                                        |Si             |A priori                                                       |Juan Ardila |
+|Members      |F1.14.member_count                                                                               |Si             |Pool de datos (pseudo) aleatorio dinámico                      |Juan Ardila |
+|Members      |F1.15.big_note_member                                                                            |Si             |Pool de datos (pseudo) aleatorio dinámico                      |Juan Ardila |
+|Members      |F1.16.verify_members_activity                                                                    |Si             |Pool de datos (pseudo) aleatorio dinámico                      |Juan Ardila |
+|Members      |F1.17.no_newsletter_member                                                                       |Si             |Pool de datos (pseudo) aleatorio dinámico                      |Juan Ardila |
+|Members      |F1.18.equal_avatar_colors                                                                        |Si             |Pool de datos (pseudo) aleatorio dinámico                      |Juan Ardila |
+|Members      |F1.19.repeated_mail                                                                              |Si             |Pool de datos (pseudo) aleatorio dinámico                      |Juan Ardila |
+|Members      |F1.20.longword_name                                                                              |Si             |Escenario Aleatorio                                            |Juan Ardila |
+|Members      |F1.21.longword_email                                                                             |Si             |Escenario Aleatorio                                            |Juan Ardila |
+|Settings     |F5.1.change_timezone                                                                             |Si             |A priori                                                       |Juan Ardila |
+|Settings     |F5.2.empty_language                                                                              |Si             |A priori                                                       |Juan Ardila |
+|Settings     |F5.3.empty_title                                                                                 |Si             |Escenario Aleatorio                                            |Juan Ardila |
+|Settings     |F5.4.change_title                                                                                |Si             |Escenario Aleatorio                                            |Juan Ardila |
+|Settings     |F5.5.change_language                                                                             |Si             |Escenario Aleatorio                                            |Juan Ardila |
+|Settings     |F5.6.big_description                                                                             |Si             |Escenario Aleatorio                                            |Juan Ardila |
+|Settings     |F5.7.random_login                                                                                |Si             |Escenario Aleatorio                                            |Juan Ardila |
+|Settings     |F5.8.change_nav_label                                                                            |Si             |Escenario Aleatorio                                            |Juan Ardila |
+|Settings     |F5.9.new_nav_label                                                                               |Si             |Escenario Aleatorio                                            |Juan Ardila |
+
 
 # Funcionalidades a probar Semana 5
 
