@@ -48,7 +48,7 @@ Los posts no deben tener una correlación estrecha entre sus campos por lo cual 
 |Aleatorios|Se usó para validar campos que no necesitan información contextual, y que en su mayoría son casi todos los formularios dentro de la funcionalidad tags, además, para validar carga de imágenes de diferentes tamaños y formatos también es supremamente útil. |
 
 
-# Funcionalidades a probar 
+# Funcionalidades a probar Semana 5
 
 
 | Funcionalidad   | Escenario de prueba | Pruebas Cypress | Pruebas Kraken | Responsable |
