@@ -28,7 +28,7 @@ Los posts no deben tener una correlación estrecha entre sus campos por lo cual 
 |Estrategia|Justificación|
 | ----------- | ----------- |
 |Pool de Datos a-Priori|Dado que se van a manejar más de 5 páginas con títulos y descripciones extensas, se prefirió trabajar con un archivo local para cargar más rápido la data y no presentar latencias a la hora de consultar un API externo. Adicional para tener una distribución homogénea de la data en las páginas. |
-|Pool de datos (pseudo) aleatorio dinámico||
+|Pool de datos (pseudo) aleatorio dinámico|Esta estrategia no fue necesaria ya que los campos de los diferentes formularios no necesitan estar relacionados entre sí y adicional no ofrecían la posibilidad de definir un número exacto de caracteres para hacer pruebas de valores de frontera.|
 |Aleatorios|Se usó esta estrategia ya que en general para trabajar con los campos de título o descripción no se requiere que se tengan relación contextual entre ellos y lo que interesa es más la generación de palabras o párrafos con gran cantidad de caracteres para validar los campos.|
 
 ## Staff
@@ -37,7 +37,7 @@ Los posts no deben tener una correlación estrecha entre sus campos por lo cual 
 | ----------- | ----------- |
 |Pool de Datos a-Priori| En este caso podíamos controlar Passwords conocidos de casos comunes que se pueden presentar al hacer cambios de passwords y además en caso de que algún escenario cambiara la contraseña pudiéramos tener conocimiento del valor de esta y que mejor manera que trabajarlo estáticamente. |
 |Pool de datos (pseudo) aleatorio dinámico|Se utilizó esta estrategia ya que Mockaroo ofrecía datos con similar estructura a los encontrados en los formularios que se necesitaban diligenciar, tales como locaciones geográficas, redes sociales, nombres completos asociados con slugs y data aleatoria para llenar en la biografía. Adicional que con cada elemento generado por el API se podían correr múltiples tests. Otra razón fue que al ejecutar la prueba en todas las circunstancias se generaba data nueva pero con el mismo formato lo que nos permite ver con mayor seguridad que se estaban probando bien los escenarios.|
-|Aleatorios||
+|Aleatorios|Se requiere contar con campos que siguieran determinado formato y que pudieran estar relacionados con otros campos que eran similares, por ende no se tuvo en cuenta esta opción. |
 
 ## Tags
 
