@@ -1,10 +1,10 @@
 # Estrategias de generación de Datos en escenarios funcionales
 
-| Estrategia      | Uso en el escenario | 
+| Estrategia      | Uso en los escenarios | 
 | ----------- | ----------- |
-| Pool de Datos a-Priori    | Para esta estrategia, en la herramienta de Cypress se cuenta con la carpeta **fixtures** en donde se alojan archivos ya conocidos que se usaran |
-| Pool de datos (pseudo) aleatorio dinámico    ||
-| Escenario Aleatorio    ||
+| Pool de Datos a-Priori    | Para esta estrategia, en la herramienta de Cypress se cuenta con la carpeta **fixtures** en donde se alojan archivos con datos fijos ya conocidos que pueden venir en formato json, csv y tambien en imagenes. Esta información se carga en el **BeforeEach** de cada escenario y de acuerdo a como vengan representados (filas o elementos) se accede a cada uno de ellos en los tests haciendo uso de indices. Adicionalmente para cargar archivos csv e imagenes se trabajaron con librerias adicionales de Cypress que se encuentran registradas en el archivo package.json para que sean usadas en el momento de la instalación. Algunos de estos elementos (Json) o registros de datos (filas en el archivo CSV) se usaban en más de un escenario |
+| Pool de datos (pseudo) aleatorio dinámico    | En esta estrategia se hizo uso de la herramienta **Mockaroo** la cual permite establecer un **Schema** donde se definen los datos que se desean generar de manera aleatoria con los respectivos tipos de campos. La ventaja de esta estrategia es que para un elemento o un objeto se generaran datos aleatorios que están relacionados entre si, dándole mayor sentido a la prueba. Luego de definirse el Schema, se configura la generación del **API** en Mockaroo y la **url** brindada es copiada para que en el método **BeforeEach** se acceda a ella y se genere los datos aleatorios distintos cada vez que se corren los datos. Dado que es una API se configura en Mockaroo para que la data sea entregada haciendo uso del método **GET** y entregándolo en formato JSON. Nuevamente, para diferentes escenarios se puede usar más de un objeto de esta colección por medo de los indices. |
+| Escenario Aleatorio    | Para esta estrategia se uso la librería **Faker** con la cual se generaban datos aleatorios de diferente tipo y longitud de acuerdo a la necesidad de cada campo en cada escenario. Algo a tener en cuenta es que los datos generados entre diferentes campos no tenían relación alguna entre ellos y esta generación se hacia durante la ejecución de cada escenario a diferencia las estrategias anteriores en la que primero se generaban los datos en el BeforeEach y luego se procedía a ejecutar el test |
 
 # Funcionalidades a probar 
 
