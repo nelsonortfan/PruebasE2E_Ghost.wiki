@@ -11,7 +11,7 @@
 ## Members
 |Estrategia|Justificación|
 | ----------- | ----------- |
-|Pool de Datos a-Priori| Casi no se utilizaron en este. |
+|Pool de Datos a-Priori| Casi no se utilizaron en este debido a temas de facilidad. Era más sencillo correr las pruebas usando faker, ya que este genera los valores muy rápido y no hay que generar previamente ningún valor. |
 |Pool de datos (pseudo) aleatorio dinámico|Los miembros solamente necesitan de dos datos obligatorios para poder ser creados, nombre y correo. Estos tienden a estar relacionados porque generalmente el correo de las personas lleva el nombre o partes del nombre de la persona. Por esta razón tiene mucho sentido utilizar Mockaroo en este ambiente.|
 |Aleatorios|Por otro lado, utilizar faker cumple con la misma función, ya que no necesariamente el correo de alguien debe coincidir con su nombre. En el caso de generar un miembro con nota o con label es útil utilizar el faker para generar una gran cantidad de palabras sin sentido, esto con el fin de probar las capacidades del sistema. La otra ventaja es que, al no depender de un api, utilizar estos datos es mucho más rápido.|
 ## Posts
