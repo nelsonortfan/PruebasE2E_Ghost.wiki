@@ -6,6 +6,48 @@
 | Pool de datos (pseudo) aleatorio dinámico    | En esta estrategia se hizo uso de la herramienta **Mockaroo** la cual permite establecer un **Schema** donde se definen los datos que se desean generar de manera aleatoria con los respectivos tipos de campos. La ventaja de esta estrategia es que para un elemento o un objeto se generaran datos aleatorios que están relacionados entre si, dándole mayor sentido a la prueba. Luego de definirse el Schema, se configura la generación del **API** en Mockaroo y la **url** brindada es copiada para que en el método **BeforeEach** se acceda a ella y se genere los datos aleatorios distintos cada vez que se corren los datos. Dado que es una API se configura en Mockaroo para que la data sea entregada haciendo uso del método **GET** y entregándolo en formato JSON. Nuevamente, para diferentes escenarios se puede usar más de un objeto de esta colección por medo de los indices. <br> Esta estrategia es la menos confiable ya que depende de un API externo que puede fallar, sin embargo al ser fácil de usar se ahorra tiempo en la generación de datos relacionados. Adicionalmente permite tener una mayor cobertura de casos al costo de poder tener escenarios flaky en donde no se hayan considerado todas las posibilidades. |
 | Escenario Aleatorio    | Para esta estrategia se uso la librería **Faker** con la cual se generaban datos aleatorios de diferente tipo y longitud de acuerdo a la necesidad de cada campo en cada escenario. Algo a tener en cuenta es que los datos generados entre diferentes campos no tenían relación alguna entre ellos y esta generación se hacia durante la ejecución de cada escenario a diferencia las estrategias anteriores en la que primero se generaban los datos en el BeforeEach y luego se procedía a ejecutar el test. <br> Esta estrategia es la más tiempo ahorra ya que es fácil de usar. Adicionalmente permite tener una mayor cobertura de casos al costo de poder tener escenarios flaky en donde no se hayan considerado todas las posibilidades.   |
 
+# Estrategias por funcionalidades
+
+## Members
+|Estrategia|Justificación|
+| ----------- | ----------- |
+|Pool de Datos a-Priori| Casi no se utilizaron en este. |
+|Pool de datos (pseudo) aleatorio dinámico|Los miembros solamente necesitan de dos datos obligatorios para poder ser creados, nombre y correo. Estos tienden a estar relacionados porque generalmente el correo de las personas lleva el nombre o partes del nombre de la persona. Por esta razón tiene mucho sentido utilizar Mockaroo en este ambiente.|
+|Aleatorios|Por otro lado, utilizar faker cumple con la misma función, ya que no necesariamente el correo de alguien debe coincidir con su nombre. En el caso de generar un miembro con nota o con label es útil utilizar el faker para generar una gran cantidad de palabras sin sentido, esto con el fin de probar las capacidades del sistema. La otra ventaja es que, al no depender de un api, utilizar estos datos es mucho más rápido.|
+## Posts
+Los posts no deben tener una correlación estrecha entre sus campos por lo cual la estrategia de generación de datos no es vital. 
+
+|Estrategia|Justificación|
+| ----------- | ----------- |
+|Pool de Datos a-Priori| Usado en casos que es necesario hacer una validación. por ejemplo en subir una imagen o hacer el embed de un video de youtube. Estos campos deben existir por lo cual esta es la única estrategia posible. |
+|Pool de datos (pseudo) aleatorio dinámico|Usados para darle sentido a los títulos de los posts, sin embargo no es necesario usar esta estrategia ya que mokcaroo no permite tener una relación entre un título y un contenido. Podrían haber sido acertados para la relación entre el título de un post y su excepción entre el contenido y sus cards de redes sociales. Sin embargo no existe ninguna validación entre estas. |
+|Aleatorios|La más usadas por su rapidez y conveniencia.|
+
+## Pages
+
+|Estrategia|Justificación|
+| ----------- | ----------- |
+|Pool de Datos a-Priori|Dado que se van a manejar más de 5 páginas con títulos y descripciones extensas, se prefirió trabajar con un archivo local para cargar más rápido la data y no presentar latencias a la hora de consultar un API externo. Adicional para tener una distribución homogénea de la data en las páginas. |
+|Pool de datos (pseudo) aleatorio dinámico||
+|Aleatorios|Se usó esta estrategia ya que en general para trabajar con los campos de título o descripción no se requiere que se tengan relación contextual entre ellos y lo que interesa es más la generación de palabras o párrafos con gran cantidad de caracteres para validar los campos.|
+
+## Staff
+
+|Estrategia|Justificación|
+| ----------- | ----------- |
+|Pool de Datos a-Priori| En este caso podíamos controlar Passwords conocidos de casos comunes que se pueden presentar al hacer cambios de passwords y además en caso de que algún escenario cambiara la contraseña pudiéramos tener conocimiento del valor de esta y que mejor manera que trabajarlo estáticamente. |
+|Pool de datos (pseudo) aleatorio dinámico|Se utilizó esta estrategia ya que Mockaroo ofrecía datos con similar estructura a los encontrados en los formularios que se necesitaban diligenciar, tales como locaciones geográficas, redes sociales, nombres completos asociados con slugs y data aleatoria para llenar en la biografía. Adicional que con cada elemento generado por el API se podían correr múltiples tests. Otra razón fue que al ejecutar la prueba en todas las circunstancias se generaba data nueva pero con el mismo formato lo que nos permite ver con mayor seguridad que se estaban probando bien los escenarios.|
+|Aleatorios||
+
+## Tags
+
+|Estrategia|Justificación|
+| ----------- | ----------- |
+|Pool de Datos a-Priori| Se usó para probar casos borde en los diferentes formularios, ya que hacerlos de manera aleatoria puede resultar un poco complicado generarlos, por lo que se requiere una información contextual previa y que pueden involucrar más de una condición a la vez.|
+|Pool de datos (pseudo) aleatorio dinámico|Se usó para probar cómo se comporta la aplicación con una gran cantidad de elementos bajo un esquema predefinido, ya que permite probar o inyectar múltiples instancias en muy corto tiempo y como ventaja añadida, con diferentes combinaciones de inputs para los campos, esto se uso mas que todo para crear y revisar que se listen correctamente muchos elementos creados de manera seguida sin que falle la aplicación.|
+|Aleatorios|Se usó para validar campos que no necesitan información contextual, y que en su mayoría son casi todos los formularios dentro de la funcionalidad tags, además, para validar carga de imágenes de diferentes tamaños y formatos también es supremamente útil. |
+
+
 # Funcionalidades a probar 
 
 
