@@ -1,3 +1,11 @@
+# Estrategias de generación de Datos en escenarios funcionales
+
+| Estrategia      | Uso en el escenario | 
+| ----------- | ----------- |
+| Pool de Datos a-Priori    | Para esta estrategia, en la herramienta de Cypress se cuenta con la carpeta **fixtures** en donde se alojan archivos ya conocidos que se usaran |
+| Pool de datos (pseudo) aleatorio dinámico    ||
+| Escenario Aleatorio    ||
+
 # Funcionalidades a probar 
 
 
