@@ -8,6 +8,11 @@ https://uniandes-my.sharepoint.com/:x:/g/personal/ji_bernal27_uniandes_edu_co/EY
 ## Pruebas VTR
 ### Ver post en diferented navegatores para un mismo tamaño de pantalla
 [ejemplo reporte](https://github.com/nelsonortfan/PruebasE2E_Ghost/blob/main/Semana1_EstrategiaFinal/VTR/postDetailRegression/results/2023-12-02T23.34.24.841Z/0/report.html). Se encontraron diferencias del 1% o menos.
+
+### Cambiar lenguaje en dos versiones de ghost diferentes con un mismo tamaño de pantalla
+
+
+
 ## Pruebas de integración y validación de datos 
 |Funcionalidad|Escenario de prueba                                   |Pruebas Cypress|Estrategia de generacion de datos|Responsable |
 |-------------|------------------------------------------------------|---------------|---------------------------------|------------|
