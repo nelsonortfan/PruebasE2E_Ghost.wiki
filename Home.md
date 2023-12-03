@@ -2,7 +2,7 @@
 # Entrega final semana 1
 
 ## Pruebas de exploración manuales
-[Resultado xlsx] ()
+https://uniandes-my.sharepoint.com/:x:/g/personal/ji_bernal27_uniandes_edu_co/EYvVlKoC6RNMnvzKk1Jg1GYBd8M1orPulQtPtzW1YGGBmw?e=trFU2t
 ## Pruebas de exploración
 
 ## Pruebas VTR
