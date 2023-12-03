@@ -37,6 +37,9 @@ https://uniandes-my.sharepoint.com/:x:/g/personal/ji_bernal27_uniandes_edu_co/EY
 |Integraciones|5. Actualizar webhooks -> 6 cambiar nombre muy largo  |Si             |Escenario Aleatorio              |Jairo Bernal|
 |Integraciones|5. Actualizar webhooks -> 7 datos vacios              |Si             |Escenario Aleatorio              |Jairo Bernal|
 |Integraciones|5. Actualizar webhooks -> 5 cambiar a url invalida    |Si             |Escenario Aleatorio              |Jairo Bernal|
+|History|1. Crear un tag y validar la accion en user history    |Si             |Escenario Aleatorio              |Angel Racini|
+|History|2. Crear un tag, luego eliminarlo y validar listado en orden en user history   |Si             |Escenario Aleatorio              |Angel Racini|
+|Change Language|1. Actualizar a un lenguaje invalido lo guarda correctamente   |Si             |Escenario Aleatorio               |Angel Racini|
 
 
 # Estrategias de generación de Datos en escenarios funcionales
