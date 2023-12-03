@@ -5,6 +5,13 @@
 https://uniandes-my.sharepoint.com/:x:/g/personal/ji_bernal27_uniandes_edu_co/EYvVlKoC6RNMnvzKk1Jg1GYBd8M1orPulQtPtzW1YGGBmw?e=trFU2t
 ## Pruebas de exploración
 
+Monkeys:
+ - Exploración automatica y aleatoria de la funcionalidad Tags con el fin de encontrar errores funcionales y no funcionales. Link: [Monkey-Tags](https://github.com/nelsonortfan/PruebasE2E_Ghost/tree/main/Semana1_EstrategiaFinal/monkey-tags)
+
+Ripper:
+ - Exploración y generacion de paths mediante un grafo para la funcionalidad Tags con el fin de encontrar errores funcionales y no funcionales. Link: [Ripper-Tags](https://github.com/nelsonortfan/PruebasE2E_Ghost/tree/main/Semana1_EstrategiaFinal/RIPuppet-Tags)
+
+
 ## Pruebas VTR
 ### Ver post en diferented navegatores para un mismo tamaño de pantalla
 [ejemplo reporte](https://github.com/nelsonortfan/PruebasE2E_Ghost/blob/main/Semana1_EstrategiaFinal/VTR/postDetailRegression/results/2023-12-02T23.34.24.841Z/0/report.html). Se encontraron diferencias del 1% o menos.
@@ -51,7 +58,6 @@ https://uniandes-my.sharepoint.com/:x:/g/personal/ji_bernal27_uniandes_edu_co/EY
 |History|2. Crear un tag, luego eliminarlo y validar listado en orden en user history   |Si             |Escenario Aleatorio              |Angel Racini|
 |Change Language|1. Actualizar a un lenguaje invalido lo guarda correctamente   |Si             |Escenario Aleatorio               |Angel Racini|
 |Pages|1. Crear una Page agregando un footer y header, luego hacer logout y visitar la página como un miembro final  |Si             |Datos A Priori              |Nelson Ortiz|
-|Pages|1. Crear una Page agregando un footer y header, luego hacer logout y visitar la página como un miembro final en una versión anterior de Ghost para comparar cambios  |Si             |Datos A Priori              |Nelson Ortiz|
 
 # Estrategias de generación de Datos en escenarios funcionales
 
