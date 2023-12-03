@@ -9,8 +9,35 @@
 ### Ver post en diferented navegatores para un mismo tamaño de pantalla
 [ejemplo reporte](https://github.com/nelsonortfan/PruebasE2E_Ghost/blob/main/Semana1_EstrategiaFinal/VTR/postDetailRegression/results/2023-12-02T23.34.24.841Z/0/report.html). Se encontraron diferencias del 1% o menos.
 ## Pruebas de integración y validación de datos 
-|Funcionalidad|Escenario de prueba                                                                              |Pruebas Cypress|Estrategia de generacion de datos                              |Responsable |
-|-------------|-------------------------------------------------------------------------------------------------|---------------|---------------------------------------------------------------|------------|
+|Funcionalidad|Escenario de prueba                                   |Pruebas Cypress|Estrategia de generacion de datos|Responsable |
+|-------------|------------------------------------------------------|---------------|---------------------------------|------------|
+|Integraciones|1. Crear Integración -> 1 Datos correctos             |Si             |Escenario Aleatorio              |Jairo Bernal|
+|Integraciones|1. Crear Integración -> 2 Nombre largo                |Si             |Escenario Aleatorio              |Jairo Bernal|
+|Integraciones|1. Crear Integración -> 3 datos vacios                |Si             |Escenario Aleatorio              |Jairo Bernal|
+|Integraciones|1. Crear Integración -> 2 nombre muy largo            |Si             |Escenario Aleatorio              |Jairo Bernal|
+|Integraciones|2. Editar integración -> 1 Editar nombre              |Si             |Escenario Aleatorio              |Jairo Bernal|
+|Integraciones|2. Editar integración -> 2 Editar descripción         |Si             |Escenario Aleatorio              |Jairo Bernal|
+|Integraciones|2. Editar integración -> 3 Editar nombre y descripción|Si             |Escenario Aleatorio              |Jairo Bernal|
+|Integraciones|2. Editar integración -> 4 Editar a nombre largo      |Si             |Escenario Aleatorio              |Jairo Bernal|
+|Integraciones|2. Editar integración -> 5 Editar a descripcion larga |Si             |Escenario Aleatorio              |Jairo Bernal|
+|Integraciones|2. Editar integración -> 6 Quitar descripción         |Si             |Escenario Aleatorio              |Jairo Bernal|
+|Integraciones|3. Regenerar credenciales -> 1 content api key        |Si             |Escenario Aleatorio              |Jairo Bernal|
+|Integraciones|3. Regenerar credenciales -> 2 admin api key          |Si             |Escenario Aleatorio              |Jairo Bernal|
+|Integraciones|4. Crear webhooks ->1 Valores validos                 |Si             |Escenario Aleatorio              |Jairo Bernal|
+|Integraciones|4. Crear webhooks ->2 Nombre largo                    |Si             |Escenario Aleatorio              |Jairo Bernal|
+|Integraciones|4. Crear webhooks ->3 Url largo                       |Si             |Escenario Aleatorio              |Jairo Bernal|
+|Integraciones|4. Crear webhooks ->2 Nombre muy  largo               |Si             |Escenario Aleatorio              |Jairo Bernal|
+|Integraciones|4. Crear webhooks ->5 Datos vacios                    |Si             |Escenario Aleatorio              |Jairo Bernal|
+|Integraciones|4. Crear webhooks ->6  URL invalida                   |Si             |Escenario Aleatorio              |Jairo Bernal|
+|Integraciones|5. Actualizar webhooks -> 1 cambiar nombre            |Si             |Escenario Aleatorio              |Jairo Bernal|
+|Integraciones|5. Actualizar webhooks -> 2 cambiar evento            |Si             |Escenario Aleatorio              |Jairo Bernal|
+|Integraciones|5. Actualizar webhooks -> 3 cambiar url               |Si             |Escenario Aleatorio              |Jairo Bernal|
+|Integraciones|5. Actualizar webhooks -> 4 cambiar nombre largo      |Si             |Escenario Aleatorio              |Jairo Bernal|
+|Integraciones|5. Actualizar webhooks -> 5 cambiar url largo         |Si             |Escenario Aleatorio              |Jairo Bernal|
+|Integraciones|5. Actualizar webhooks -> 6 cambiar nombre muy largo  |Si             |Escenario Aleatorio              |Jairo Bernal|
+|Integraciones|5. Actualizar webhooks -> 7 datos vacios              |Si             |Escenario Aleatorio              |Jairo Bernal|
+|Integraciones|5. Actualizar webhooks -> 5 cambiar a url invalida    |Si             |Escenario Aleatorio              |Jairo Bernal|
+
 
 # Estrategias de generación de Datos en escenarios funcionales
 
