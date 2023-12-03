@@ -50,7 +50,7 @@ https://uniandes-my.sharepoint.com/:x:/g/personal/ji_bernal27_uniandes_edu_co/EY
 |History|1. Crear un tag y validar la accion en user history    |Si             |Escenario Aleatorio              |Angel Racini|
 |History|2. Crear un tag, luego eliminarlo y validar listado en orden en user history   |Si             |Escenario Aleatorio              |Angel Racini|
 |Change Language|1. Actualizar a un lenguaje invalido lo guarda correctamente   |Si             |Escenario Aleatorio               |Angel Racini|
-
+|Pages|1. Crear una Page agregando un footer y header, luego hacer logout y visitar la página como un miembro final  |Si             |Datos A Priori              |Nelson Ortiz|
 
 # Estrategias de generación de Datos en escenarios funcionales
 
