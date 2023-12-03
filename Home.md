@@ -58,7 +58,7 @@ Ripper:
 |History|2. Crear un tag, luego eliminarlo y validar listado en orden en user history   |Si             |Escenario Aleatorio              |Angel Racini|
 |Change Language|1. Actualizar a un lenguaje invalido lo guarda correctamente   |Si             |Escenario Aleatorio               |Angel Racini|
 |Navigation|1. Vaciar botones de navigation, crear page, crear botón de navigation con la la url de la page creada previamente y verificar que en el site se muestre este botón y funcione. | Si | Escenario pseudo-aleatorio | Juan Andrés Ardila |
-|Navigation|2. Vaciar botones de navigation, crear n cantidad de pages, crear n cantidad de botones de navigation con las pages creadas y verificar que en el site se muestren estos botones y funcionen todos.  | Si | Escenario pseudo-aleatorio | Juan Andrés Ardila |
+|Navigation|2. Vaciar botones de navigation, crear n cantidad de pages, crear n cantidad de botones de navigation con las pages creadas y verificar que en el site se muestren estos botones y funcionen todos.  | Si | Escenario pseudo-aleatorio y aleatorio | Juan Andrés Ardila |
 |Pages|1. Crear una Page agregando un footer y header, luego hacer logout y visitar la página como un miembro final  |Si             |Datos A Priori              |Nelson Ortiz|
 
 # Estrategias de generación de Datos en escenarios funcionales
