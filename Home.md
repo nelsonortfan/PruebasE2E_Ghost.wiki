@@ -8,6 +8,9 @@ https://uniandes-my.sharepoint.com/:x:/g/personal/ji_bernal27_uniandes_edu_co/EY
 ## Pruebas VTR
 ### Ver post en diferented navegatores para un mismo tamaño de pantalla
 [ejemplo reporte](https://github.com/nelsonortfan/PruebasE2E_Ghost/blob/main/Semana1_EstrategiaFinal/VTR/postDetailRegression/results/2023-12-02T23.34.24.841Z/0/report.html). Se encontraron diferencias del 1% o menos.
+### Ver Pages sin Login en diferentes versiones de Ghost
+[Versiones reporte pages](https://github.com/nelsonortfan/PruebasE2E_Ghost/blob/main/Semana1_EstrategiaFinal/VTR/BackstopReportPages/backstop_data/html_report/index.html). Se encontraron diferencias del 21% o menos.
+
 
 ### Cambiar lenguaje en dos versiones de ghost diferentes con un mismo tamaño de pantalla
 
